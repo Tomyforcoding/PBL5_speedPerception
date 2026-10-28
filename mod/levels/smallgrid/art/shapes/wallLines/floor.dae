@@ -1,0 +1,93 @@
+<?xml version="1.0" ?>
+<COLLADA xmlns="http://www.collada.org/2005/11/COLLADASchema" version="1.4.1">
+  <asset>
+    <contributor>
+      <author>Blender Simple DAE Exporter</author>
+    </contributor>
+    <created>2024-01-01T00:00:00</created>
+    <modified>2024-01-01T00:00:00</modified>
+    <unit name="meter" meter="1"/>
+    <up_axis>Z_UP</up_axis>
+  </asset>
+  <library_images/>
+  <library_materials>
+    <material id="wallwhite-material" name="wallwhite">
+      <instance_effect url="#wallwhite-effect"/>
+    </material>
+  </library_materials>
+  <library_effects>
+    <effect id="wallwhite-effect" name="wallwhite">
+      <profile_COMMON>
+        <technique sid="common">
+          <lambert>
+            <diffuse>
+              <color sid="diffuse">0.9999999999999999 0.9999999999999999 0.9999999999999999 1.0</color>
+            </diffuse>
+            <index_of_refraction sid="ior">1.0</index_of_refraction>
+          </lambert>
+        </technique>
+      </profile_COMMON>
+    </effect>
+  </library_effects>
+  <library_geometries>
+    <geometry id="wall.cutter.001-mesh" name="wall.cutter.001">
+      <mesh>
+        <source id="wall.cutter.001-mesh-positions" name="positions">
+          <float_array id="wall.cutter.001-mesh-positions-array" count="24">599.9549560546875 -14.79104232788086 0.18172739446163177 599.9549560546875 15.20895767211914 0.18172870576381683 599.9549560546875 -14.79104232788086 -0.23299238085746765 599.9549560546875 15.20895767211914 -0.2329910695552826 -600.0451049804688 -14.79104232788086 0.18172739446163177 -600.0451049804688 15.20895767211914 0.18172870576381683 -600.0451049804688 -14.79104232788086 -0.23299238085746765 -600.0451049804688 15.20895767211914 -0.2329910695552826</float_array>
+          <technique_common>
+            <accessor source="#wall.cutter.001-mesh-positions-array" count="8" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <source id="wall.cutter.001-mesh-normals" name="normals">
+          <float_array id="wall.cutter.001-mesh-normals-array" count="108">0.0 -1.0 0.0 0.0 -1.0 0.0 0.0 -1.0 0.0 0.0 4.371007378267677e-08 -1.0 0.0 4.371007378267677e-08 -1.0 0.0 4.371007378267677e-08 -1.0 -1.0 0.0 0.0 -1.0 0.0 0.0 -1.0 0.0 0.0 0.0 1.0 0.0 0.0 1.0 0.0 0.0 1.0 0.0 1.0 2.452867420288385e-06 0.0 1.0 2.452867420288385e-06 0.0 1.0 2.452867420288385e-06 0.0 0.0 -4.371007733539045e-08 1.0 0.0 -4.371007733539045e-08 1.0 0.0 -4.371007733539045e-08 1.0 0.0 -1.0 0.0 0.0 -1.0 0.0 0.0 -1.0 0.0 0.0 4.371007733539045e-08 -1.0 0.0 4.371007733539045e-08 -1.0 0.0 4.371007733539045e-08 -1.0 -1.0 -1.0636227898430661e-06 0.0 -1.0 -1.0636227898430661e-06 0.0 -1.0 -1.0636227898430661e-06 0.0 0.0 1.0 0.0 0.0 1.0 0.0 0.0 1.0 0.0 1.0 -1.3702406249649357e-06 0.0 1.0 -1.3702406249649357e-06 0.0 1.0 -1.3702406249649357e-06 0.0 0.0 -4.371007378267677e-08 1.0 0.0 -4.371007378267677e-08 1.0 0.0 -4.371007378267677e-08 1.0</float_array>
+          <technique_common>
+            <accessor source="#wall.cutter.001-mesh-normals-array" count="36" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <source id="wall.cutter.001-mesh-uvs" name="uvs">
+          <float_array id="wall.cutter.001-mesh-uvs-array" count="72">0.875 0.5 0.625 0.75 0.625 0.5 0.625 0.75 0.375 1.0 0.375 0.75 0.625 0.0 0.375 0.25 0.375 0.0 0.375 0.5 0.125 0.75 0.125 0.5 0.625 0.5 0.375 0.75 0.375 0.5 0.625 0.25 0.375 0.5 0.375 0.25 0.875 0.5 0.875 0.75 0.625 0.75 0.625 0.75 0.625 1.0 0.375 1.0 0.625 0.0 0.625 0.25 0.375 0.25 0.375 0.5 0.375 0.75 0.125 0.75 0.625 0.5 0.625 0.75 0.375 0.75 0.625 0.25 0.625 0.5 0.375 0.5</float_array>
+          <technique_common>
+            <accessor source="#wall.cutter.001-mesh-uvs-array" count="36" stride="2">
+              <param name="S" type="float"/>
+              <param name="T" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <vertices id="wall.cutter.001-mesh-vertices">
+          <input semantic="POSITION" source="#wall.cutter.001-mesh-positions"/>
+        </vertices>
+        <triangles count="12" material="wallwhite-material">
+          <input semantic="VERTEX" source="#wall.cutter.001-mesh-vertices" offset="0"/>
+          <input semantic="NORMAL" source="#wall.cutter.001-mesh-normals" offset="1"/>
+          <input semantic="TEXCOORD" source="#wall.cutter.001-mesh-uvs" offset="2" set="0"/>
+          <p>4 0 0 2 1 1 0 2 2 2 3 3 7 4 4 3 5 5 6 6 6 5 7 7 7 8 8 1 9 9 7 10 10 5 11 11 0 12 12 3 13 13 1 14 14 4 15 15 1 16 16 5 17 17 4 18 18 6 19 19 2 20 20 2 21 21 6 22 22 7 23 23 6 24 24 4 25 25 5 26 26 1 27 27 3 28 28 7 29 29 0 30 30 2 31 31 3 32 32 4 33 33 0 34 34 1 35 35</p>
+        </triangles>
+      </mesh>
+    </geometry>
+  </library_geometries>
+  <library_visual_scenes>
+    <visual_scene id="Scene" name="Scene">
+      <node id="wall.cutter.001" name="wall.cutter.001" type="NODE">
+        <matrix sid="transform">1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 1</matrix>
+        <instance_geometry url="#wall.cutter.001-mesh">
+          <bind_material>
+            <technique_common>
+              <instance_material symbol="wallwhite-material" target="#wallwhite-material"/>
+            </technique_common>
+          </bind_material>
+        </instance_geometry>
+      </node>
+    </visual_scene>
+  </library_visual_scenes>
+  <scene>
+    <instance_visual_scene url="#Scene"/>
+  </scene>
+</COLLADA>

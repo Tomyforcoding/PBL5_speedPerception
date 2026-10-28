@@ -1,0 +1,533 @@
+{
+  "lineblack0": {
+    "name": "lineblack0",
+    "mapTo": "lineblack0",
+    "class": "Material",
+    "Stages": [
+      {
+        "diffuseColor": [
+          0,
+          0,
+          0,
+          1
+        ]
+      },
+      {},
+      {},
+      {}
+    ]
+  },
+  "lineblack0.1": {
+    "name": "lineblack0.1",
+    "mapTo": "lineblack0.1",
+    "class": "Material",
+    "Stages": [
+      {
+        "diffuseColor": [
+          0.0509800017,
+          0.0509800017,
+          0.0509800017,
+          1
+        ],
+        "emissive": true
+      },
+      {},
+      {},
+      {}
+    ]
+  },
+  "lineblack0.2": {
+    "name": "lineblack0.2",
+    "mapTo": "lineblack0.2",
+    "class": "Material",
+    "Stages": [
+      {
+        "diffuseColor": [
+          0.109803997,
+          0.109803997,
+          0.109803997,
+          0.109803997
+        ],
+        "emissive": true
+      },
+      {},
+      {},
+      {}
+    ]
+  },
+  "lineblack0.3": {
+    "name": "lineblack0.3",
+    "mapTo": "lineblack0.3",
+    "class": "Material",
+    "Stages": [
+      {
+        "diffuseColor": [
+          0.160784006,
+          0.160784006,
+          0.160784006,
+          1
+        ],
+        "emissive": true
+      },
+      {},
+      {},
+      {}
+    ]
+  },
+  "lineblack0.4": {
+    "name": "lineblack0.4",
+    "mapTo": "lineblack0.4",
+    "class": "Material",
+    "Stages": [
+      {
+        "diffuseColor": [
+          0.211765006,
+          0.211765006,
+          0.211765006,
+          1
+        ],
+        "emissive": true
+      },
+      {},
+      {},
+      {}
+    ]
+  },
+  "lineblack0.5": {
+    "name": "lineblack0.5",
+    "mapTo": "lineblack0.5",
+    "class": "Material",
+    "Stages": [
+      {
+        "diffuseColor": [
+          0.258823991,
+          0.258823991,
+          0.258823991,
+          1
+        ],
+        "emissive": true
+      },
+      {},
+      {},
+      {}
+    ]
+  },
+  "lineblack0.6": {
+    "name": "lineblack0.6",
+    "mapTo": "lineblack0.6",
+    "class": "Material",
+    "Stages": [
+      {
+        "diffuseColor": [
+          0.321568996,
+          0.321568996,
+          0.321568996,
+          1
+        ],
+        "emissive": true
+      },
+      {},
+      {},
+      {}
+    ]
+  },
+  "lineblack0.7": {
+    "name": "lineblack0.7",
+    "mapTo": "lineblack0.7",
+    "class": "Material",
+    "Stages": [
+      {
+        "diffuseColor": [
+          0.368627012,
+          0.368627012,
+          0.368627012,
+          1
+        ],
+        "emissive": true
+      },
+      {},
+      {},
+      {}
+    ]
+  },
+  "lineblack0.8": {
+    "name": "lineblack0.8",
+    "mapTo": "lineblack0.8",
+    "class": "Material",
+    "Stages": [
+      {
+        "diffuseColor": [
+          0.419607997,
+          0.419607997,
+          0.419607997,
+          1
+        ],
+        "emissive": true
+      },
+      {},
+      {},
+      {}
+    ]
+  },
+  "lineblack0.9": {
+    "name": "lineblack0.9",
+    "mapTo": "lineblack0.9",
+    "class": "Material",
+    "Stages": [
+      {
+        "diffuseColor": [
+          0.470587999,
+          0.470587999,
+          0.470587999,
+          1
+        ],
+        "emissive": true
+      },
+      {},
+      {},
+      {}
+    ]
+  },
+  "lineblack1": {
+    "name": "lineblack1",
+    "mapTo": "lineblack1",
+    "class": "Material",
+    "Stages": [
+      {
+        "diffuseColor": [
+          0,
+          0,
+          0,
+          1
+        ]
+      },
+      {},
+      {},
+      {}
+    ]
+  },
+  "lineblack1.0": {
+    "name": "lineblack1.0",
+    "mapTo": "lineblack1.0",
+    "class": "Material",
+    "Stages": [
+      {
+        "diffuseColor": [
+          0.529411972,
+          0.529411972,
+          0.529411972,
+          1
+        ],
+        "emissive": true
+      },
+      {},
+      {},
+      {}
+    ]
+  },
+  "lineblack1.1": {
+    "name": "lineblack1.1",
+    "mapTo": "lineblack1.1",
+    "class": "Material",
+    "Stages": [
+      {
+        "diffuseColor": [
+          0.580392003,
+          0.580392003,
+          0.580392003,
+          1
+        ],
+        "emissive": true
+      },
+      {},
+      {},
+      {}
+    ]
+  },
+  "lineblack1.2": {
+    "name": "lineblack1.2",
+    "mapTo": "lineblack1.2",
+    "class": "Material",
+    "Stages": [
+      {
+        "diffuseColor": [
+          0.631372988,
+          0.631372988,
+          0.631372988,
+          1
+        ],
+        "emissive": true
+      },
+      {},
+      {},
+      {}
+    ]
+  },
+  "lineblack1.3": {
+    "name": "lineblack1.3",
+    "mapTo": "lineblack1.3",
+    "class": "Material",
+    "Stages": [
+      {
+        "diffuseColor": [
+          0.678430974,
+          0.678430974,
+          0.678430974,
+          1
+        ],
+        "emissive": true
+      },
+      {},
+      {},
+      {}
+    ]
+  },
+  "lineblack1.4": {
+    "name": "lineblack1.4",
+    "mapTo": "lineblack1.4",
+    "class": "Material",
+    "Stages": [
+      {
+        "diffuseColor": [
+          0.741176009,
+          0.741176009,
+          0.741176009,
+          1
+        ],
+        "emissive": true
+      },
+      {},
+      {},
+      {}
+    ]
+  },
+  "lineblack1.5": {
+    "name": "lineblack1.5",
+    "mapTo": "lineblack1.5",
+    "class": "Material",
+    "Stages": [
+      {
+        "diffuseColor": [
+          0.788235009,
+          0.788235009,
+          0.788235009,
+          1
+        ],
+        "emissive": true
+      },
+      {},
+      {},
+      {}
+    ]
+  },
+  "lineblack1.6": {
+    "name": "lineblack1.6",
+    "mapTo": "lineblack1.6",
+    "class": "Material",
+    "Stages": [
+      {
+        "diffuseColor": [
+          0.839215994,
+          0.839215994,
+          0.839215994,
+          1
+        ],
+        "emissive": true
+      },
+      {},
+      {},
+      {}
+    ]
+  },
+  "lineblack1.7": {
+    "name": "lineblack1.7",
+    "mapTo": "lineblack1.7",
+    "class": "Material",
+    "Stages": [
+      {
+        "diffuseColor": [
+          0.890196025,
+          0.890196025,
+          0.890196025,
+          1
+        ],
+        "emissive": true
+      },
+      {},
+      {},
+      {}
+    ]
+  },
+  "lineblack1.8": {
+    "name": "lineblack1.8",
+    "mapTo": "lineblack1.8",
+    "class": "Material",
+    "Stages": [
+      {
+        "diffuseColor": [
+          0.949020028,
+          0.949020028,
+          0.949020028,
+          1
+        ],
+        "emissive": true
+      },
+      {},
+      {},
+      {}
+    ]
+  },
+  "lineblack1.9": {
+    "name": "lineblack1.9",
+    "mapTo": "lineblack1.9",
+    "class": "Material",
+    "Stages": [
+      {
+        "emissive": true
+      },
+      {},
+      {},
+      {}
+    ]
+  },
+  "tutorial_text": {
+    "name": "tutorial_text",
+    "mapTo": "tutorial_text",
+    "class": "Material",
+    "Stages": [
+      {
+        "diffuseColor": [
+          0.156863004,
+          0.549019992,
+          1,
+          1
+        ],
+        "glow": true
+      },
+      {
+        "diffuseColor": null,
+        "glow": null
+      },
+      {
+        "diffuseColor": null,
+        "glow": null
+      },
+      {
+        "diffuseColor": null,
+        "glow": null
+      }
+    ]
+  },
+  "tutorial_textRed": {
+    "name": "tutorial_textRed",
+    "mapTo": "tutorial_textRed",
+    "class": "Material",
+    "Stages": [
+      {
+        "diffuseColor": [
+          1,
+          0,
+          0,
+          1
+        ],
+        "emissive": true
+      },
+      {
+        "diffuseColor": null,
+        "emissive": null
+      },
+      {
+        "diffuseColor": null,
+        "emissive": null
+      },
+      {
+        "diffuseColor": null,
+        "emissive": null
+      }
+    ]
+  },
+  "tutorial_textYellow": {
+    "name": "tutorial_textYellow",
+    "mapTo": "tutorial_textYellow",
+    "class": "Material",
+    "Stages": [
+      {
+        "diffuseColor": [
+          1,
+          0.600000024,
+          0.0509800017,
+          1
+        ],
+        "emissive": true
+      },
+      {
+        "diffuseColor": null,
+        "emissive": null
+      },
+      {
+        "diffuseColor": null,
+        "emissive": null
+      },
+      {
+        "diffuseColor": null,
+        "emissive": null
+      }
+    ]
+  },
+  "wallgray": {
+    "name": "wallgray",
+    "mapTo": "wallgray",
+    "class": "Material",
+    "Stages": [
+      {
+        "diffuseColor": [
+          0.658824027,
+          0.658824027,
+          0.658824027,
+          1
+        ],
+        "emissive": true
+      },
+      {
+        "diffuseColor": null,
+        "emissive": null
+      },
+      {
+        "diffuseColor": null,
+        "emissive": null
+      },
+      {
+        "diffuseColor": null,
+        "emissive": null
+      }
+    ]
+  },
+  "wallpurple": {
+    "name": "wallpurple",
+    "mapTo": "wallpurple",
+    "class": "Material",
+    "Stages": [
+      {
+        "diffuseColor": [
+          1,
+          0.717647016,
+          0.972549021,
+          1
+        ],
+        "emissive": true
+      },
+      {
+        "diffuseColor": null,
+        "emissive": null
+      },
+      {
+        "diffuseColor": null,
+        "emissive": null
+      },
+      {
+        "diffuseColor": null,
+        "emissive": null
+      }
+    ]
+  }
+}

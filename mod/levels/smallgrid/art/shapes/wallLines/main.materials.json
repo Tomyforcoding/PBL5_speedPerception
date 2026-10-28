@@ -1,0 +1,52 @@
+{
+  "line_dark_gray": {
+    "name": "line_dark_gray",
+    "mapTo": "line_dark_gray",
+    "class": "Material",
+    "Stages": [
+      {
+        "diffuseColor": [
+          0.662993491,
+          0.662994623,
+          0.662996292,
+          1
+        ]
+      },
+      {
+        "diffuseColor": null
+      },
+      {
+        "diffuseColor": null
+      },
+      {
+        "diffuseColor": null
+      }
+    ],
+    "translucentBlendOp": "None"
+  },
+  "wall_light_gray": {
+    "name": "wall_light_gray",
+    "mapTo": "wall_light_gray",
+    "class": "Material",
+    "Stages": [
+      {
+        "diffuseColor": [
+          0.744973361,
+          0.744983494,
+          0.744993389,
+          1
+        ]
+      },
+      {
+        "diffuseColor": null
+      },
+      {
+        "diffuseColor": null
+      },
+      {
+        "diffuseColor": null
+      }
+    ],
+    "translucentBlendOp": "None"
+  }
+}

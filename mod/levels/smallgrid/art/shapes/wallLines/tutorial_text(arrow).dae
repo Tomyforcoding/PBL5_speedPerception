@@ -1,0 +1,145 @@
+<?xml version="1.0" ?>
+<COLLADA xmlns="http://www.collada.org/2005/11/COLLADASchema" version="1.4.1">
+  <asset>
+    <contributor>
+      <author>Blender Simple DAE Exporter</author>
+    </contributor>
+    <created>2024-01-01T00:00:00</created>
+    <modified>2024-01-01T00:00:00</modified>
+    <unit name="meter" meter="1"/>
+    <up_axis>Z_UP</up_axis>
+  </asset>
+  <library_images/>
+  <library_materials>
+    <material id="tutorial_text-material" name="tutorial_text">
+      <instance_effect url="#tutorial_text-effect"/>
+    </material>
+  </library_materials>
+  <library_effects>
+    <effect id="tutorial_text-effect" name="tutorial_text">
+      <profile_COMMON>
+        <technique sid="common">
+          <lambert>
+            <diffuse>
+              <color sid="diffuse">0.15699980667308563 0.5480005462817052 0.9063396081518806 1.0</color>
+            </diffuse>
+            <index_of_refraction sid="ior">1.0</index_of_refraction>
+          </lambert>
+        </technique>
+      </profile_COMMON>
+    </effect>
+  </library_effects>
+  <library_geometries>
+    <geometry id="Cube-mesh" name="Cube">
+      <mesh>
+        <source id="Cube-mesh-positions" name="positions">
+          <float_array id="Cube-mesh-positions-array" count="24">0.15000000596046448 0.02500000037252903 1.0 0.15000000596046448 0.02500000037252903 -1.0 0.15000000596046448 -0.02500000037252903 1.0 0.15000000596046448 -0.02500000037252903 -1.0 -0.15000000596046448 0.02500000037252903 1.0 -0.15000000596046448 0.02500000037252903 -1.0 -0.15000000596046448 -0.02500000037252903 1.0 -0.15000000596046448 -0.02500000037252903 -1.0</float_array>
+          <technique_common>
+            <accessor source="#Cube-mesh-positions-array" count="8" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <source id="Cube-mesh-normals" name="normals">
+          <float_array id="Cube-mesh-normals-array" count="108">0.0 0.0 0.6666666865348816 0.0 0.0 0.6666666865348816 0.0 0.0 0.6666666865348816 0.0 -1.0 0.0 0.0 -1.0 0.0 0.0 -1.0 0.0 -1.0 0.0 0.0 -1.0 0.0 0.0 -1.0 0.0 0.0 0.0 0.0 -0.6666666865348816 0.0 0.0 -0.6666666865348816 0.0 0.0 -0.6666666865348816 1.0 0.0 0.0 1.0 0.0 0.0 1.0 0.0 0.0 0.0 1.0 0.0 0.0 1.0 0.0 0.0 1.0 0.0 0.0 0.0 0.6666666865348816 0.0 0.0 0.6666666865348816 0.0 0.0 0.6666666865348816 0.0 -1.0 0.0 0.0 -1.0 0.0 0.0 -1.0 0.0 -1.0 0.0 0.0 -1.0 0.0 0.0 -1.0 0.0 0.0 0.0 0.0 -0.6666666865348816 0.0 0.0 -0.6666666865348816 0.0 0.0 -0.6666666865348816 1.0 0.0 0.0 1.0 0.0 0.0 1.0 0.0 0.0 0.0 1.0 0.0 0.0 1.0 0.0 0.0 1.0 0.0</float_array>
+          <technique_common>
+            <accessor source="#Cube-mesh-normals-array" count="36" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <source id="Cube-mesh-uvs" name="uvs">
+          <float_array id="Cube-mesh-uvs-array" count="72">0.875 0.5 0.625 0.75 0.625 0.5 0.625 0.75 0.375 1.0 0.375 0.75 0.625 0.0 0.375 0.25 0.375 0.0 0.375 0.5 0.125 0.75 0.125 0.5 0.625 0.5 0.375 0.75 0.375 0.5 0.625 0.25 0.375 0.5 0.375 0.25 0.875 0.5 0.875 0.75 0.625 0.75 0.625 0.75 0.625 1.0 0.375 1.0 0.625 0.0 0.625 0.25 0.375 0.25 0.375 0.5 0.375 0.75 0.125 0.75 0.625 0.5 0.625 0.75 0.375 0.75 0.625 0.25 0.625 0.5 0.375 0.5</float_array>
+          <technique_common>
+            <accessor source="#Cube-mesh-uvs-array" count="36" stride="2">
+              <param name="S" type="float"/>
+              <param name="T" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <vertices id="Cube-mesh-vertices">
+          <input semantic="POSITION" source="#Cube-mesh-positions"/>
+        </vertices>
+        <triangles count="12" material="tutorial_text-material">
+          <input semantic="VERTEX" source="#Cube-mesh-vertices" offset="0"/>
+          <input semantic="NORMAL" source="#Cube-mesh-normals" offset="1"/>
+          <input semantic="TEXCOORD" source="#Cube-mesh-uvs" offset="2" set="0"/>
+          <p>4 0 0 2 1 1 0 2 2 2 3 3 7 4 4 3 5 5 6 6 6 5 7 7 7 8 8 1 9 9 7 10 10 5 11 11 0 12 12 3 13 13 1 14 14 4 15 15 1 16 16 5 17 17 4 18 18 6 19 19 2 20 20 2 21 21 6 22 22 7 23 23 6 24 24 4 25 25 5 26 26 1 27 27 3 28 28 7 29 29 0 30 30 2 31 31 3 32 32 4 33 33 0 34 34 1 35 35</p>
+        </triangles>
+      </mesh>
+    </geometry>
+    <geometry id="Cylinder-mesh" name="Cylinder">
+      <mesh>
+        <source id="Cylinder-mesh-positions" name="positions">
+          <float_array id="Cylinder-mesh-positions-array" count="18">0.0 0.03999996930360794 2.05949330329895 0.0 -0.040000028908252716 2.05949330329895 0.6062177419662476 0.04000001400709152 1.009493350982666 0.6062177419662476 -0.039999984204769135 1.009493350982666 -0.6062177419662476 0.04000001400709152 1.009493350982666 -0.6062177419662476 -0.039999984204769135 1.009493350982666</float_array>
+          <technique_common>
+            <accessor source="#Cylinder-mesh-positions-array" count="6" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <source id="Cylinder-mesh-normals" name="normals">
+          <float_array id="Cylinder-mesh-normals-array" count="72">0.8660253882408142 -2.1855694143368964e-08 0.5 0.8660253882408142 -2.1855694143368964e-08 0.5 0.8660253882408142 -2.1855694143368964e-08 0.5 0.0 4.371138828673793e-08 -1.0 0.0 4.371138828673793e-08 -1.0 0.0 4.371138828673793e-08 -1.0 0.0 -1.0 -4.371138828673793e-08 0.0 -1.0 -4.371138828673793e-08 0.0 -1.0 -4.371138828673793e-08 -0.8660253882408142 -2.1855694143368964e-08 0.5 -0.8660253882408142 -2.1855694143368964e-08 0.5 -0.8660253882408142 -2.1855694143368964e-08 0.5 0.0 1.0 4.371138828673793e-08 0.0 1.0 4.371138828673793e-08 0.0 1.0 4.371138828673793e-08 0.8660253882408142 -2.1855694143368964e-08 0.5 0.8660253882408142 -2.1855694143368964e-08 0.5 0.8660253882408142 -2.1855694143368964e-08 0.5 0.0 4.371138828673793e-08 -1.0 0.0 4.371138828673793e-08 -1.0 0.0 4.371138828673793e-08 -1.0 -0.8660253882408142 -2.1855694143368964e-08 0.5 -0.8660253882408142 -2.1855694143368964e-08 0.5 -0.8660253882408142 -2.1855694143368964e-08 0.5</float_array>
+          <technique_common>
+            <accessor source="#Cylinder-mesh-normals-array" count="24" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <source id="Cylinder-mesh-uvs" name="uvs">
+          <float_array id="Cylinder-mesh-uvs-array" count="48">1.0 1.0 0.6666666269302368 0.5 1.0 0.5 0.6666666269302368 1.0 0.333333283662796 0.5 0.6666666269302368 0.5 0.45784610509872437 0.12999999523162842 0.25 0.49000000953674316 0.04215390980243683 0.12999999523162842 0.333333283662796 1.0 -5.960464477539063e-08 0.5 0.333333283662796 0.5 0.75 0.49000000953674316 0.9578461050987244 0.12999999523162842 0.5421538949012756 0.12999999523162842 1.0 1.0 0.6666666269302368 1.0 0.6666666269302368 0.5 0.6666666269302368 1.0 0.333333283662796 1.0 0.333333283662796 0.5 0.333333283662796 1.0 -5.960464477539063e-08 1.0 -5.960464477539063e-08 0.5</float_array>
+          <technique_common>
+            <accessor source="#Cylinder-mesh-uvs-array" count="24" stride="2">
+              <param name="S" type="float"/>
+              <param name="T" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <vertices id="Cylinder-mesh-vertices">
+          <input semantic="POSITION" source="#Cylinder-mesh-positions"/>
+        </vertices>
+        <triangles count="8" material="tutorial_text-material">
+          <input semantic="VERTEX" source="#Cylinder-mesh-vertices" offset="0"/>
+          <input semantic="NORMAL" source="#Cylinder-mesh-normals" offset="1"/>
+          <input semantic="TEXCOORD" source="#Cylinder-mesh-uvs" offset="2" set="0"/>
+          <p>1 0 0 2 1 1 0 2 2 3 3 3 4 4 4 2 5 5 3 6 6 1 7 7 5 8 8 5 9 9 0 10 10 4 11 11 0 12 12 2 13 13 4 14 14 1 15 15 3 16 16 2 17 17 3 18 18 5 19 19 4 20 20 5 21 21 1 22 22 0 23 23</p>
+        </triangles>
+      </mesh>
+    </geometry>
+  </library_geometries>
+  <library_visual_scenes>
+    <visual_scene id="Scene" name="Scene">
+      <node id="Cube" name="Cube" type="NODE">
+        <matrix sid="transform">1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 1</matrix>
+        <instance_geometry url="#Cube-mesh">
+          <bind_material>
+            <technique_common>
+              <instance_material symbol="tutorial_text-material" target="#tutorial_text-material"/>
+            </technique_common>
+          </bind_material>
+        </instance_geometry>
+      </node>
+      <node id="Cylinder" name="Cylinder" type="NODE">
+        <matrix sid="transform">1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 1</matrix>
+        <instance_geometry url="#Cylinder-mesh">
+          <bind_material>
+            <technique_common>
+              <instance_material symbol="tutorial_text-material" target="#tutorial_text-material"/>
+            </technique_common>
+          </bind_material>
+        </instance_geometry>
+      </node>
+    </visual_scene>
+  </library_visual_scenes>
+  <scene>
+    <instance_visual_scene url="#Scene"/>
+  </scene>
+</COLLADA>

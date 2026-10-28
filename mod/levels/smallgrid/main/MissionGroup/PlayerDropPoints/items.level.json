@@ -1,0 +1,1 @@
+{"name":"spawn_default1","class":"SpawnSphere","__parent":"PlayerDropPoints","position":[-98.2711334,3649.6665,-0.0150496345],"autoplaceOnSpawn":"0","dataBlock":"SpawnSphereMarker","enabled":"1","homingCount":"0","indoorWeight":"1","isAIControlled":"0","lockCount":"0","outdoorWeight":"1","radius":5,"sphereWeight":"1"}

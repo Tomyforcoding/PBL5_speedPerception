@@ -1,0 +1,54 @@
+{
+  "DefaultParticle": {
+    "name": "DefaultParticle",
+    "class": "ParticleData",
+    "persistentId": "9afa19f8-a05d-4220-aba9-fa9dac60d613",
+    "animTexName": "core/art/defaultParticle.png",
+    "colors": [
+      [
+        0.992125988,
+        0.00787402038,
+        0.0314961001,
+        1
+      ],
+      [
+        1,
+        0.834645987,
+        0,
+        0.645668983
+      ],
+      [
+        1,
+        0.299212992,
+        0,
+        0.33070901
+      ],
+      [
+        0.732282996,
+        1,
+        0,
+        0
+      ]
+    ],
+    "dragCoefficient": 0.498533994,
+    "inheritedVelFactor": 0.499022007,
+    "lifetimeMS": 1313,
+    "lifetimeVarianceMS": 500,
+    "sizes": [
+      0,
+      0.497467011,
+      0.738569975,
+      0.997986019
+    ],
+    "spinRandomMax": 360,
+    "spinRandomMin": -360,
+    "textureName": "core/art/defaultParticle.png",
+    "times": [
+      null,
+      0.494118005,
+      null,
+      null
+    ],
+    "useInvAlpha": true
+  }
+}

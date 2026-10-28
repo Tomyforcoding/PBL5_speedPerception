@@ -1,0 +1,1479 @@
+<?xml version="1.0" ?>
+<COLLADA xmlns="http://www.collada.org/2005/11/COLLADASchema" version="1.4.1">
+  <asset>
+    <contributor>
+      <author>Blender Simple DAE Exporter</author>
+    </contributor>
+    <created>2024-01-01T00:00:00</created>
+    <modified>2024-01-01T00:00:00</modified>
+    <unit name="meter" meter="1"/>
+    <up_axis>Z_UP</up_axis>
+  </asset>
+  <library_images/>
+  <library_materials>
+    <material id="wallwhite-material" name="wallwhite">
+      <instance_effect url="#wallwhite-effect"/>
+    </material>
+    <material id="lineblack0-material" name="lineblack0">
+      <instance_effect url="#lineblack0-effect"/>
+    </material>
+    <material id="lineblack0.1-material" name="lineblack0.1">
+      <instance_effect url="#lineblack0.1-effect"/>
+    </material>
+    <material id="lineblack0.2-material" name="lineblack0.2">
+      <instance_effect url="#lineblack0.2-effect"/>
+    </material>
+    <material id="lineblack0.3-material" name="lineblack0.3">
+      <instance_effect url="#lineblack0.3-effect"/>
+    </material>
+    <material id="lineblack0.4-material" name="lineblack0.4">
+      <instance_effect url="#lineblack0.4-effect"/>
+    </material>
+    <material id="lineblack0.5-material" name="lineblack0.5">
+      <instance_effect url="#lineblack0.5-effect"/>
+    </material>
+    <material id="lineblack0.6-material" name="lineblack0.6">
+      <instance_effect url="#lineblack0.6-effect"/>
+    </material>
+    <material id="lineblack0.7-material" name="lineblack0.7">
+      <instance_effect url="#lineblack0.7-effect"/>
+    </material>
+    <material id="lineblack0.8-material" name="lineblack0.8">
+      <instance_effect url="#lineblack0.8-effect"/>
+    </material>
+    <material id="lineblack0.9-material" name="lineblack0.9">
+      <instance_effect url="#lineblack0.9-effect"/>
+    </material>
+    <material id="lineblack1.0-material" name="lineblack1.0">
+      <instance_effect url="#lineblack1.0-effect"/>
+    </material>
+    <material id="lineblack1.1-material" name="lineblack1.1">
+      <instance_effect url="#lineblack1.1-effect"/>
+    </material>
+    <material id="lineblack1.2-material" name="lineblack1.2">
+      <instance_effect url="#lineblack1.2-effect"/>
+    </material>
+    <material id="lineblack1.3-material" name="lineblack1.3">
+      <instance_effect url="#lineblack1.3-effect"/>
+    </material>
+    <material id="lineblack1.4-material" name="lineblack1.4">
+      <instance_effect url="#lineblack1.4-effect"/>
+    </material>
+    <material id="lineblack1.5-material" name="lineblack1.5">
+      <instance_effect url="#lineblack1.5-effect"/>
+    </material>
+    <material id="lineblack1.6-material" name="lineblack1.6">
+      <instance_effect url="#lineblack1.6-effect"/>
+    </material>
+    <material id="lineblack1.7-material" name="lineblack1.7">
+      <instance_effect url="#lineblack1.7-effect"/>
+    </material>
+    <material id="lineblack1.8-material" name="lineblack1.8">
+      <instance_effect url="#lineblack1.8-effect"/>
+    </material>
+    <material id="lineblack1.9-material" name="lineblack1.9">
+      <instance_effect url="#lineblack1.9-effect"/>
+    </material>
+  </library_materials>
+  <library_effects>
+    <effect id="wallwhite-effect" name="wallwhite">
+      <profile_COMMON>
+        <technique sid="common">
+          <lambert>
+            <diffuse>
+              <color sid="diffuse">0.9999999999999999 0.9999999999999999 0.9999999999999999 1.0</color>
+            </diffuse>
+            <index_of_refraction sid="ior">1.0</index_of_refraction>
+          </lambert>
+        </technique>
+      </profile_COMMON>
+    </effect>
+    <effect id="lineblack0-effect" name="lineblack0">
+      <profile_COMMON>
+        <technique sid="common">
+          <lambert>
+            <diffuse>
+              <color sid="diffuse">0.0 0.0 0.0 1.0</color>
+            </diffuse>
+            <index_of_refraction sid="ior">1.0</index_of_refraction>
+          </lambert>
+        </technique>
+      </profile_COMMON>
+    </effect>
+    <effect id="lineblack0.1-effect" name="lineblack0.1">
+      <profile_COMMON>
+        <technique sid="common">
+          <lambert>
+            <diffuse>
+              <color sid="diffuse">0.04999963392420067 0.049999794382847774 0.04999993931294364 1.0</color>
+            </diffuse>
+            <index_of_refraction sid="ior">1.0</index_of_refraction>
+          </lambert>
+        </technique>
+      </profile_COMMON>
+    </effect>
+    <effect id="lineblack0.2-effect" name="lineblack0.2">
+      <profile_COMMON>
+        <technique sid="common">
+          <lambert>
+            <diffuse>
+              <color sid="diffuse">0.11000345157192898 0.11000236296336413 0.11000127434474424 1.0</color>
+            </diffuse>
+            <index_of_refraction sid="ior">1.0</index_of_refraction>
+          </lambert>
+        </technique>
+      </profile_COMMON>
+    </effect>
+    <effect id="lineblack0.3-effect" name="lineblack0.3">
+      <profile_COMMON>
+        <technique sid="common">
+          <lambert>
+            <diffuse>
+              <color sid="diffuse">0.1599997714634282 0.1600001282503634 0.16500115278318903 1.0</color>
+            </diffuse>
+            <index_of_refraction sid="ior">1.0</index_of_refraction>
+          </lambert>
+        </technique>
+      </profile_COMMON>
+    </effect>
+    <effect id="lineblack0.4-effect" name="lineblack0.4">
+      <profile_COMMON>
+        <technique sid="common">
+          <lambert>
+            <diffuse>
+              <color sid="diffuse">0.2100066772598264 0.21000416218390783 0.21000160175697913 1.0</color>
+            </diffuse>
+            <index_of_refraction sid="ior">1.0</index_of_refraction>
+          </lambert>
+        </technique>
+      </profile_COMMON>
+    </effect>
+    <effect id="lineblack0.5-effect" name="lineblack0.5">
+      <profile_COMMON>
+        <technique sid="common">
+          <lambert>
+            <diffuse>
+              <color sid="diffuse">0.26001108106898835 0.2600068296821987 0.2600025426376094 1.0</color>
+            </diffuse>
+            <index_of_refraction sid="ior">1.0</index_of_refraction>
+          </lambert>
+        </technique>
+      </profile_COMMON>
+    </effect>
+    <effect id="lineblack0.6-effect" name="lineblack0.6">
+      <profile_COMMON>
+        <technique sid="common">
+          <lambert>
+            <diffuse>
+              <color sid="diffuse">0.31999275297691443 0.31999523365691346 0.31999765856908907 1.0</color>
+            </diffuse>
+            <index_of_refraction sid="ior">1.0</index_of_refraction>
+          </lambert>
+        </technique>
+      </profile_COMMON>
+    </effect>
+    <effect id="lineblack0.7-effect" name="lineblack0.7">
+      <profile_COMMON>
+        <technique sid="common">
+          <lambert>
+            <diffuse>
+              <color sid="diffuse">0.3700017755759986 0.37000128434317514 0.37000057088456356 1.0</color>
+            </diffuse>
+            <index_of_refraction sid="ior">1.0</index_of_refraction>
+          </lambert>
+        </technique>
+      </profile_COMMON>
+    </effect>
+    <effect id="lineblack0.8-effect" name="lineblack0.8">
+      <profile_COMMON>
+        <technique sid="common">
+          <lambert>
+            <diffuse>
+              <color sid="diffuse">0.42001289833834143 0.4200079337634232 0.4200029891347474 1.0</color>
+            </diffuse>
+            <index_of_refraction sid="ior">1.0</index_of_refraction>
+          </lambert>
+        </technique>
+      </profile_COMMON>
+    </effect>
+    <effect id="lineblack0.9-effect" name="lineblack0.9">
+      <profile_COMMON>
+        <technique sid="common">
+          <lambert>
+            <diffuse>
+              <color sid="diffuse">0.46999923727438303 0.47000028137722644 0.4700015865016927 1.0</color>
+            </diffuse>
+            <index_of_refraction sid="ior">1.0</index_of_refraction>
+          </lambert>
+        </technique>
+      </profile_COMMON>
+    </effect>
+    <effect id="lineblack1.0-effect" name="lineblack1.0">
+      <profile_COMMON>
+        <technique sid="common">
+          <lambert>
+            <diffuse>
+              <color sid="diffuse">0.5299890228626591 0.5299935394723961 0.5299980859441499 1.0</color>
+            </diffuse>
+            <index_of_refraction sid="ior">1.0</index_of_refraction>
+          </lambert>
+        </technique>
+      </profile_COMMON>
+    </effect>
+    <effect id="lineblack1.1-effect" name="lineblack1.1">
+      <profile_COMMON>
+        <technique sid="common">
+          <lambert>
+            <diffuse>
+              <color sid="diffuse">0.5800321320180633 0.5800233327015198 0.580014693206473 1.0</color>
+            </diffuse>
+            <index_of_refraction sid="ior">1.0</index_of_refraction>
+          </lambert>
+        </technique>
+      </profile_COMMON>
+    </effect>
+    <effect id="lineblack1.2-effect" name="lineblack1.2">
+      <profile_COMMON>
+        <technique sid="common">
+          <lambert>
+            <diffuse>
+              <color sid="diffuse">0.6300096966596918 0.6300065071610659 0.63000348551161 1.0</color>
+            </diffuse>
+            <index_of_refraction sid="ior">1.0</index_of_refraction>
+          </lambert>
+        </technique>
+      </profile_COMMON>
+    </effect>
+    <effect id="lineblack1.3-effect" name="lineblack1.3">
+      <profile_COMMON>
+        <technique sid="common">
+          <lambert>
+            <diffuse>
+              <color sid="diffuse">0.6799926897697338 0.6799941239108422 0.6799953407547712 1.0</color>
+            </diffuse>
+            <index_of_refraction sid="ior">1.0</index_of_refraction>
+          </lambert>
+        </technique>
+      </profile_COMMON>
+    </effect>
+    <effect id="lineblack1.4-effect" name="lineblack1.4">
+      <profile_COMMON>
+        <technique sid="common">
+          <lambert>
+            <diffuse>
+              <color sid="diffuse">0.7399704970283628 0.7399780900573389 0.7399859944873319 1.0</color>
+            </diffuse>
+            <index_of_refraction sid="ior">1.0</index_of_refraction>
+          </lambert>
+        </technique>
+      </profile_COMMON>
+    </effect>
+    <effect id="lineblack1.5-effect" name="lineblack1.5">
+      <profile_COMMON>
+        <technique sid="common">
+          <lambert>
+            <diffuse>
+              <color sid="diffuse">0.7900010326550274 0.7900004964065378 0.7900002104071486 1.0</color>
+            </diffuse>
+            <index_of_refraction sid="ior">1.0</index_of_refraction>
+          </lambert>
+        </technique>
+      </profile_COMMON>
+    </effect>
+    <effect id="lineblack1.6-effect" name="lineblack1.6">
+      <profile_COMMON>
+        <technique sid="common">
+          <lambert>
+            <diffuse>
+              <color sid="diffuse">0.8400290572667289 0.8400219326919757 0.8400145441602185 1.0</color>
+            </diffuse>
+            <index_of_refraction sid="ior">1.0</index_of_refraction>
+          </lambert>
+        </technique>
+      </profile_COMMON>
+    </effect>
+    <effect id="lineblack1.7-effect" name="lineblack1.7">
+      <profile_COMMON>
+        <technique sid="common">
+          <lambert>
+            <diffuse>
+              <color sid="diffuse">0.8900182693456012 0.8900143872748251 0.8900053086441985 1.0</color>
+            </diffuse>
+            <index_of_refraction sid="ior">1.0</index_of_refraction>
+          </lambert>
+        </technique>
+      </profile_COMMON>
+    </effect>
+    <effect id="lineblack1.8-effect" name="lineblack1.8">
+      <profile_COMMON>
+        <technique sid="common">
+          <lambert>
+            <diffuse>
+              <color sid="diffuse">0.9499903259847816 0.9499920086544765 0.9499934950094261 1.0</color>
+            </diffuse>
+            <index_of_refraction sid="ior">1.0</index_of_refraction>
+          </lambert>
+        </technique>
+      </profile_COMMON>
+    </effect>
+    <effect id="lineblack1.9-effect" name="lineblack1.9">
+      <profile_COMMON>
+        <technique sid="common">
+          <lambert>
+            <diffuse>
+              <color sid="diffuse">0.9999999999999999 0.9999999999999999 0.9999999999999999 1.0</color>
+            </diffuse>
+            <index_of_refraction sid="ior">1.0</index_of_refraction>
+          </lambert>
+        </technique>
+      </profile_COMMON>
+    </effect>
+  </library_effects>
+  <library_geometries>
+    <geometry id="wall-mesh" name="wall">
+      <mesh>
+        <source id="wall-mesh-positions" name="positions">
+          <float_array id="wall-mesh-positions-array" count="24">299.9774475097656 0.1817280352115631 14.79104232788086 299.9774475097656 0.1817280352115631 -15.20895767211914 299.9774475097656 -0.23299174010753632 14.79104232788086 299.9774475097656 -0.23299174010753632 -15.20895767211914 -300.0225524902344 0.1817280352115631 14.79104232788086 -300.0225524902344 0.1817280352115631 -15.20895767211914 -300.0225524902344 -0.23299174010753632 14.79104232788086 -300.0225524902344 -0.23299174010753632 -15.20895767211914</float_array>
+          <technique_common>
+            <accessor source="#wall-mesh-positions-array" count="8" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <source id="wall-mesh-normals" name="normals">
+          <float_array id="wall-mesh-normals-array" count="108">0.0 0.0 0.9999999403953552 0.0 0.0 0.9999999403953552 0.0 0.0 0.9999999403953552 0.0 -1.4399995803833008 0.0 0.0 -1.4399995803833008 0.0 0.0 -1.4399995803833008 0.0 -1.0 0.0 0.0 -1.0 0.0 0.0 -1.0 0.0 0.0 0.0 0.0 -0.9999999403953552 0.0 0.0 -0.9999999403953552 0.0 0.0 -0.9999999403953552 1.0 0.0 0.0 1.0 0.0 0.0 1.0 0.0 0.0 0.0 1.4399995803833008 0.0 0.0 1.4399995803833008 0.0 0.0 1.4399995803833008 0.0 0.0 0.0 0.9999999403953552 0.0 0.0 0.9999999403953552 0.0 0.0 0.9999999403953552 0.0 -1.4399995803833008 0.0 0.0 -1.4399995803833008 0.0 0.0 -1.4399995803833008 0.0 -1.0 0.0 0.0 -1.0 0.0 0.0 -1.0 0.0 0.0 0.0 0.0 -0.9999999403953552 0.0 0.0 -0.9999999403953552 0.0 0.0 -0.9999999403953552 1.0 0.0 0.0 1.0 0.0 0.0 1.0 0.0 0.0 0.0 1.4399995803833008 0.0 0.0 1.4399995803833008 0.0 0.0 1.4399995803833008 0.0</float_array>
+          <technique_common>
+            <accessor source="#wall-mesh-normals-array" count="36" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <source id="wall-mesh-uvs" name="uvs">
+          <float_array id="wall-mesh-uvs-array" count="72">0.875 0.5 0.625 0.75 0.625 0.5 0.625 0.75 0.375 1.0 0.375 0.75 0.625 0.0 0.375 0.25 0.375 0.0 0.375 0.5 0.125 0.75 0.125 0.5 0.625 0.5 0.375 0.75 0.375 0.5 0.625 0.25 0.375 0.5 0.375 0.25 0.875 0.5 0.875 0.75 0.625 0.75 0.625 0.75 0.625 1.0 0.375 1.0 0.625 0.0 0.625 0.25 0.375 0.25 0.375 0.5 0.375 0.75 0.125 0.75 0.625 0.5 0.625 0.75 0.375 0.75 0.625 0.25 0.625 0.5 0.375 0.5</float_array>
+          <technique_common>
+            <accessor source="#wall-mesh-uvs-array" count="36" stride="2">
+              <param name="S" type="float"/>
+              <param name="T" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <vertices id="wall-mesh-vertices">
+          <input semantic="POSITION" source="#wall-mesh-positions"/>
+        </vertices>
+        <triangles count="12" material="wallwhite-material">
+          <input semantic="VERTEX" source="#wall-mesh-vertices" offset="0"/>
+          <input semantic="NORMAL" source="#wall-mesh-normals" offset="1"/>
+          <input semantic="TEXCOORD" source="#wall-mesh-uvs" offset="2" set="0"/>
+          <p>4 0 0 2 1 1 0 2 2 2 3 3 7 4 4 3 5 5 6 6 6 5 7 7 7 8 8 1 9 9 7 10 10 5 11 11 0 12 12 3 13 13 1 14 14 4 15 15 1 16 16 5 17 17 4 18 18 6 19 19 2 20 20 2 21 21 6 22 22 7 23 23 6 24 24 4 25 25 5 26 26 1 27 27 3 28 28 7 29 29 0 30 30 2 31 31 3 32 32 4 33 33 0 34 34 1 35 35</p>
+        </triangles>
+      </mesh>
+    </geometry>
+    <geometry id="Plane-mesh" name="Plane">
+      <mesh>
+        <source id="Plane-mesh-positions" name="positions">
+          <float_array id="Plane-mesh-positions-array" count="12">2.909712314605713 -10.85921859741211 7.680018424987793 4.909712314605713 -10.85921859741211 7.680018424987793 2.909712314605713 -8.85921859741211 7.680018424987793 4.909712314605713 -8.85921859741211 7.680018424987793</float_array>
+          <technique_common>
+            <accessor source="#Plane-mesh-positions-array" count="4" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <source id="Plane-mesh-normals" name="normals">
+          <float_array id="Plane-mesh-normals-array" count="18">0.0 0.0 1.0 0.0 0.0 1.0 0.0 0.0 1.0 0.0 0.0 1.0 0.0 0.0 1.0 0.0 0.0 1.0</float_array>
+          <technique_common>
+            <accessor source="#Plane-mesh-normals-array" count="6" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <source id="Plane-mesh-uvs" name="uvs">
+          <float_array id="Plane-mesh-uvs-array" count="12">1.0 0.0 0.0 1.0 0.0 0.0 1.0 0.0 1.0 1.0 0.0 1.0</float_array>
+          <technique_common>
+            <accessor source="#Plane-mesh-uvs-array" count="6" stride="2">
+              <param name="S" type="float"/>
+              <param name="T" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <vertices id="Plane-mesh-vertices">
+          <input semantic="POSITION" source="#Plane-mesh-positions"/>
+        </vertices>
+        <triangles count="2">
+          <input semantic="VERTEX" source="#Plane-mesh-vertices" offset="0"/>
+          <input semantic="NORMAL" source="#Plane-mesh-normals" offset="1"/>
+          <input semantic="TEXCOORD" source="#Plane-mesh-uvs" offset="2" set="0"/>
+          <p>1 0 0 2 1 1 0 2 2 1 3 3 3 4 4 2 5 5</p>
+        </triangles>
+      </mesh>
+    </geometry>
+    <geometry id="line-mesh" name="line">
+      <mesh>
+        <source id="line-mesh-positions" name="positions">
+          <float_array id="line-mesh-positions-array" count="24">-300.02862548828125 -0.48000001907348633 -15.210000038146973 -300.02862548828125 -0.48000001907348633 14.789999961853027 -300.02862548828125 0.019999980926513672 -15.210000038146973 -300.02862548828125 0.019999980926513672 14.789999961853027 -285.02862548828125 -0.48000001907348633 -15.210000038146973 -285.02862548828125 -0.48000001907348633 14.789999961853027 -285.02862548828125 0.019999980926513672 -15.210000038146973 -285.02862548828125 0.019999980926513672 14.789999961853027</float_array>
+          <technique_common>
+            <accessor source="#line-mesh-positions-array" count="8" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <source id="line-mesh-normals" name="normals">
+          <float_array id="line-mesh-normals-array" count="108">-1.0 0.0 0.0 -1.0 0.0 0.0 -1.0 0.0 0.0 0.0 1.0 0.0 0.0 1.0 0.0 0.0 1.0 0.0 1.0 0.0 0.0 1.0 0.0 0.0 1.0 0.0 0.0 0.0 -1.0 0.0 0.0 -1.0 0.0 0.0 -1.0 0.0 0.0 0.0 -1.0 0.0 0.0 -1.0 0.0 0.0 -1.0 0.0 0.0 1.0 0.0 0.0 1.0 0.0 0.0 1.0 -1.0 0.0 0.0 -1.0 0.0 0.0 -1.0 0.0 0.0 0.0 1.0 0.0 0.0 1.0 0.0 0.0 1.0 0.0 1.0 0.0 0.0 1.0 0.0 0.0 1.0 0.0 0.0 0.0 -1.0 0.0 0.0 -1.0 0.0 0.0 -1.0 0.0 0.0 0.0 -1.0 0.0 0.0 -1.0 0.0 0.0 -1.0 0.0 0.0 1.0 0.0 0.0 1.0 0.0 0.0 1.0</float_array>
+          <technique_common>
+            <accessor source="#line-mesh-normals-array" count="36" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <source id="line-mesh-uvs" name="uvs">
+          <float_array id="line-mesh-uvs-array" count="72">0.625 0.0 0.375 0.25 0.375 0.0 0.625 0.25 0.375 0.5 0.375 0.25 0.625 0.5 0.375 0.75 0.375 0.5 0.625 0.75 0.375 1.0 0.375 0.75 0.375 0.5 0.125 0.75 0.125 0.5 0.875 0.5 0.625 0.75 0.625 0.5 0.625 0.0 0.625 0.25 0.375 0.25 0.625 0.25 0.625 0.5 0.375 0.5 0.625 0.5 0.625 0.75 0.375 0.75 0.625 0.75 0.625 1.0 0.375 1.0 0.375 0.5 0.375 0.75 0.125 0.75 0.875 0.5 0.875 0.75 0.625 0.75</float_array>
+          <technique_common>
+            <accessor source="#line-mesh-uvs-array" count="36" stride="2">
+              <param name="S" type="float"/>
+              <param name="T" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <vertices id="line-mesh-vertices">
+          <input semantic="POSITION" source="#line-mesh-positions"/>
+        </vertices>
+        <triangles count="12" material="lineblack0-material">
+          <input semantic="VERTEX" source="#line-mesh-vertices" offset="0"/>
+          <input semantic="NORMAL" source="#line-mesh-normals" offset="1"/>
+          <input semantic="TEXCOORD" source="#line-mesh-uvs" offset="2" set="0"/>
+          <p>1 0 0 2 1 1 0 2 2 3 3 3 6 4 4 2 5 5 7 6 6 4 7 7 6 8 8 5 9 9 0 10 10 4 11 11 6 12 12 0 13 13 2 14 14 3 15 15 5 16 16 7 17 17 1 18 18 3 19 19 2 20 20 3 21 21 7 22 22 6 23 23 7 24 24 5 25 25 4 26 26 5 27 27 1 28 28 0 29 29 6 30 30 4 31 31 0 32 32 3 33 33 1 34 34 5 35 35</p>
+        </triangles>
+      </mesh>
+    </geometry>
+    <geometry id="line.001-mesh" name="line.001">
+      <mesh>
+        <source id="line.001-mesh-positions" name="positions">
+          <float_array id="line.001-mesh-positions-array" count="24">-270.02862548828125 -0.48000001907348633 -15.210000038146973 -270.02862548828125 0.019999980926513672 -15.210000038146973 -270.02862548828125 -0.48000001907348633 14.789999961853027 -255.02862548828125 -0.48000001907348633 -15.210000038146973 -255.02862548828125 0.019999980926513672 -15.210000038146973 -255.02862548828125 -0.48000001907348633 14.789999961853027 -255.02862548828125 0.019999980926513672 14.789999961853027 -270.02862548828125 0.019999980926513672 14.789999961853027</float_array>
+          <technique_common>
+            <accessor source="#line.001-mesh-positions-array" count="8" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <source id="line.001-mesh-normals" name="normals">
+          <float_array id="line.001-mesh-normals-array" count="108">0.0 0.0 -1.0 0.0 0.0 -1.0 0.0 0.0 -1.0 -1.0 0.0 0.0 -1.0 0.0 0.0 -1.0 0.0 0.0 0.0 -1.0 0.0 0.0 -1.0 0.0 0.0 -1.0 0.0 1.0 0.0 0.0 1.0 0.0 0.0 1.0 0.0 0.0 0.0 0.0 1.0 0.0 0.0 1.0 0.0 0.0 1.0 0.0 1.0 0.0 0.0 1.0 0.0 0.0 1.0 0.0 0.0 0.0 -1.0 0.0 0.0 -1.0 0.0 0.0 -1.0 -1.0 0.0 0.0 -1.0 0.0 0.0 -1.0 0.0 0.0 0.0 -1.0 0.0 0.0 -1.0 0.0 0.0 -1.0 0.0 1.0 0.0 0.0 1.0 0.0 0.0 1.0 0.0 0.0 0.0 0.0 1.0 0.0 0.0 1.0 0.0 0.0 1.0 0.0 1.0 0.0 0.0 1.0 0.0 0.0 1.0 0.0</float_array>
+          <technique_common>
+            <accessor source="#line.001-mesh-normals-array" count="36" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <source id="line.001-mesh-uvs" name="uvs">
+          <float_array id="line.001-mesh-uvs-array" count="72">0.375 0.5 0.125 0.75 0.125 0.5 0.625 0.0 0.375 0.25 0.375 0.0 0.625 0.75 0.375 1.0 0.375 0.75 0.625 0.5 0.375 0.75 0.375 0.5 0.875 0.5 0.625 0.75 0.625 0.5 0.625 0.25 0.375 0.5 0.375 0.25 0.375 0.5 0.375 0.75 0.125 0.75 0.625 0.0 0.625 0.25 0.375 0.25 0.625 0.75 0.625 1.0 0.375 1.0 0.625 0.5 0.625 0.75 0.375 0.75 0.875 0.5 0.875 0.75 0.625 0.75 0.625 0.25 0.625 0.5 0.375 0.5</float_array>
+          <technique_common>
+            <accessor source="#line.001-mesh-uvs-array" count="36" stride="2">
+              <param name="S" type="float"/>
+              <param name="T" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <vertices id="line.001-mesh-vertices">
+          <input semantic="POSITION" source="#line.001-mesh-positions"/>
+        </vertices>
+        <triangles count="12" material="lineblack0.1-material">
+          <input semantic="VERTEX" source="#line.001-mesh-vertices" offset="0"/>
+          <input semantic="NORMAL" source="#line.001-mesh-normals" offset="1"/>
+          <input semantic="TEXCOORD" source="#line.001-mesh-uvs" offset="2" set="0"/>
+          <p>4 0 0 0 1 1 1 2 2 2 3 3 1 4 4 0 5 5 5 6 6 0 7 7 3 8 8 6 9 9 3 10 10 4 11 11 7 12 12 5 13 13 6 14 14 7 15 15 4 16 16 1 17 17 4 18 18 3 19 19 0 20 20 2 21 21 7 22 22 1 23 23 5 24 24 2 25 25 0 26 26 6 27 27 5 28 28 3 29 29 7 30 30 2 31 31 5 32 32 7 33 33 6 34 34 4 35 35</p>
+        </triangles>
+      </mesh>
+    </geometry>
+    <geometry id="line.002-mesh" name="line.002">
+      <mesh>
+        <source id="line.002-mesh-positions" name="positions">
+          <float_array id="line.002-mesh-positions-array" count="24">-240.02862548828125 -0.48000001907348633 -15.210000038146973 -240.02862548828125 0.019999980926513672 -15.210000038146973 -240.02862548828125 -0.48000001907348633 14.789999961853027 -225.02862548828125 -0.48000001907348633 -15.210000038146973 -225.02862548828125 0.019999980926513672 -15.210000038146973 -225.02862548828125 -0.48000001907348633 14.789999961853027 -225.02862548828125 0.019999980926513672 14.789999961853027 -240.02862548828125 0.019999980926513672 14.789999961853027</float_array>
+          <technique_common>
+            <accessor source="#line.002-mesh-positions-array" count="8" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <source id="line.002-mesh-normals" name="normals">
+          <float_array id="line.002-mesh-normals-array" count="108">0.0 0.0 -1.0 0.0 0.0 -1.0 0.0 0.0 -1.0 -1.0 0.0 0.0 -1.0 0.0 0.0 -1.0 0.0 0.0 0.0 -1.0 0.0 0.0 -1.0 0.0 0.0 -1.0 0.0 1.0 0.0 0.0 1.0 0.0 0.0 1.0 0.0 0.0 0.0 0.0 1.0 0.0 0.0 1.0 0.0 0.0 1.0 0.0 1.0 0.0 0.0 1.0 0.0 0.0 1.0 0.0 0.0 0.0 -1.0 0.0 0.0 -1.0 0.0 0.0 -1.0 -1.0 0.0 0.0 -1.0 0.0 0.0 -1.0 0.0 0.0 0.0 -1.0 0.0 0.0 -1.0 0.0 0.0 -1.0 0.0 1.0 0.0 0.0 1.0 0.0 0.0 1.0 0.0 0.0 0.0 0.0 1.0 0.0 0.0 1.0 0.0 0.0 1.0 0.0 1.0 0.0 0.0 1.0 0.0 0.0 1.0 0.0</float_array>
+          <technique_common>
+            <accessor source="#line.002-mesh-normals-array" count="36" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <source id="line.002-mesh-uvs" name="uvs">
+          <float_array id="line.002-mesh-uvs-array" count="72">0.375 0.5 0.125 0.75 0.125 0.5 0.625 0.0 0.375 0.25 0.375 0.0 0.625 0.75 0.375 1.0 0.375 0.75 0.625 0.5 0.375 0.75 0.375 0.5 0.875 0.5 0.625 0.75 0.625 0.5 0.625 0.25 0.375 0.5 0.375 0.25 0.375 0.5 0.375 0.75 0.125 0.75 0.625 0.0 0.625 0.25 0.375 0.25 0.625 0.75 0.625 1.0 0.375 1.0 0.625 0.5 0.625 0.75 0.375 0.75 0.875 0.5 0.875 0.75 0.625 0.75 0.625 0.25 0.625 0.5 0.375 0.5</float_array>
+          <technique_common>
+            <accessor source="#line.002-mesh-uvs-array" count="36" stride="2">
+              <param name="S" type="float"/>
+              <param name="T" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <vertices id="line.002-mesh-vertices">
+          <input semantic="POSITION" source="#line.002-mesh-positions"/>
+        </vertices>
+        <triangles count="12" material="lineblack0.2-material">
+          <input semantic="VERTEX" source="#line.002-mesh-vertices" offset="0"/>
+          <input semantic="NORMAL" source="#line.002-mesh-normals" offset="1"/>
+          <input semantic="TEXCOORD" source="#line.002-mesh-uvs" offset="2" set="0"/>
+          <p>4 0 0 0 1 1 1 2 2 2 3 3 1 4 4 0 5 5 5 6 6 0 7 7 3 8 8 6 9 9 3 10 10 4 11 11 7 12 12 5 13 13 6 14 14 7 15 15 4 16 16 1 17 17 4 18 18 3 19 19 0 20 20 2 21 21 7 22 22 1 23 23 5 24 24 2 25 25 0 26 26 6 27 27 5 28 28 3 29 29 7 30 30 2 31 31 5 32 32 7 33 33 6 34 34 4 35 35</p>
+        </triangles>
+      </mesh>
+    </geometry>
+    <geometry id="line.003-mesh" name="line.003">
+      <mesh>
+        <source id="line.003-mesh-positions" name="positions">
+          <float_array id="line.003-mesh-positions-array" count="24">-210.02862548828125 -0.48000001907348633 -15.210000038146973 -210.02862548828125 0.019999980926513672 -15.210000038146973 -210.02862548828125 -0.48000001907348633 14.789999961853027 -195.02862548828125 -0.48000001907348633 -15.210000038146973 -195.02862548828125 0.019999980926513672 -15.210000038146973 -195.02862548828125 -0.48000001907348633 14.789999961853027 -195.02862548828125 0.019999980926513672 14.789999961853027 -210.02862548828125 0.019999980926513672 14.789999961853027</float_array>
+          <technique_common>
+            <accessor source="#line.003-mesh-positions-array" count="8" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <source id="line.003-mesh-normals" name="normals">
+          <float_array id="line.003-mesh-normals-array" count="108">0.0 0.0 -1.0 0.0 0.0 -1.0 0.0 0.0 -1.0 -1.0 0.0 0.0 -1.0 0.0 0.0 -1.0 0.0 0.0 0.0 -1.0 0.0 0.0 -1.0 0.0 0.0 -1.0 0.0 1.0 0.0 0.0 1.0 0.0 0.0 1.0 0.0 0.0 0.0 0.0 1.0 0.0 0.0 1.0 0.0 0.0 1.0 0.0 1.0 0.0 0.0 1.0 0.0 0.0 1.0 0.0 0.0 0.0 -1.0 0.0 0.0 -1.0 0.0 0.0 -1.0 -1.0 0.0 0.0 -1.0 0.0 0.0 -1.0 0.0 0.0 0.0 -1.0 0.0 0.0 -1.0 0.0 0.0 -1.0 0.0 1.0 0.0 0.0 1.0 0.0 0.0 1.0 0.0 0.0 0.0 0.0 1.0 0.0 0.0 1.0 0.0 0.0 1.0 0.0 1.0 0.0 0.0 1.0 0.0 0.0 1.0 0.0</float_array>
+          <technique_common>
+            <accessor source="#line.003-mesh-normals-array" count="36" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <source id="line.003-mesh-uvs" name="uvs">
+          <float_array id="line.003-mesh-uvs-array" count="72">0.375 0.5 0.125 0.75 0.125 0.5 0.625 0.0 0.375 0.25 0.375 0.0 0.625 0.75 0.375 1.0 0.375 0.75 0.625 0.5 0.375 0.75 0.375 0.5 0.875 0.5 0.625 0.75 0.625 0.5 0.625 0.25 0.375 0.5 0.375 0.25 0.375 0.5 0.375 0.75 0.125 0.75 0.625 0.0 0.625 0.25 0.375 0.25 0.625 0.75 0.625 1.0 0.375 1.0 0.625 0.5 0.625 0.75 0.375 0.75 0.875 0.5 0.875 0.75 0.625 0.75 0.625 0.25 0.625 0.5 0.375 0.5</float_array>
+          <technique_common>
+            <accessor source="#line.003-mesh-uvs-array" count="36" stride="2">
+              <param name="S" type="float"/>
+              <param name="T" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <vertices id="line.003-mesh-vertices">
+          <input semantic="POSITION" source="#line.003-mesh-positions"/>
+        </vertices>
+        <triangles count="12" material="lineblack0.3-material">
+          <input semantic="VERTEX" source="#line.003-mesh-vertices" offset="0"/>
+          <input semantic="NORMAL" source="#line.003-mesh-normals" offset="1"/>
+          <input semantic="TEXCOORD" source="#line.003-mesh-uvs" offset="2" set="0"/>
+          <p>4 0 0 0 1 1 1 2 2 2 3 3 1 4 4 0 5 5 5 6 6 0 7 7 3 8 8 6 9 9 3 10 10 4 11 11 7 12 12 5 13 13 6 14 14 7 15 15 4 16 16 1 17 17 4 18 18 3 19 19 0 20 20 2 21 21 7 22 22 1 23 23 5 24 24 2 25 25 0 26 26 6 27 27 5 28 28 3 29 29 7 30 30 2 31 31 5 32 32 7 33 33 6 34 34 4 35 35</p>
+        </triangles>
+      </mesh>
+    </geometry>
+    <geometry id="line.004-mesh" name="line.004">
+      <mesh>
+        <source id="line.004-mesh-positions" name="positions">
+          <float_array id="line.004-mesh-positions-array" count="24">-180.02862548828125 -0.48000001907348633 -15.210000038146973 -180.02862548828125 0.019999980926513672 -15.210000038146973 -180.02862548828125 -0.48000001907348633 14.789999961853027 -165.02862548828125 -0.48000001907348633 -15.210000038146973 -165.02862548828125 0.019999980926513672 -15.210000038146973 -165.02862548828125 -0.48000001907348633 14.789999961853027 -165.02862548828125 0.019999980926513672 14.789999961853027 -180.02862548828125 0.019999980926513672 14.789999961853027</float_array>
+          <technique_common>
+            <accessor source="#line.004-mesh-positions-array" count="8" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <source id="line.004-mesh-normals" name="normals">
+          <float_array id="line.004-mesh-normals-array" count="108">0.0 0.0 -1.0 0.0 0.0 -1.0 0.0 0.0 -1.0 -1.0 0.0 0.0 -1.0 0.0 0.0 -1.0 0.0 0.0 0.0 -1.0 0.0 0.0 -1.0 0.0 0.0 -1.0 0.0 1.0 0.0 0.0 1.0 0.0 0.0 1.0 0.0 0.0 0.0 0.0 1.0 0.0 0.0 1.0 0.0 0.0 1.0 0.0 1.0 0.0 0.0 1.0 0.0 0.0 1.0 0.0 0.0 0.0 -1.0 0.0 0.0 -1.0 0.0 0.0 -1.0 -1.0 0.0 0.0 -1.0 0.0 0.0 -1.0 0.0 0.0 0.0 -1.0 0.0 0.0 -1.0 0.0 0.0 -1.0 0.0 1.0 0.0 0.0 1.0 0.0 0.0 1.0 0.0 0.0 0.0 0.0 1.0 0.0 0.0 1.0 0.0 0.0 1.0 0.0 1.0 0.0 0.0 1.0 0.0 0.0 1.0 0.0</float_array>
+          <technique_common>
+            <accessor source="#line.004-mesh-normals-array" count="36" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <source id="line.004-mesh-uvs" name="uvs">
+          <float_array id="line.004-mesh-uvs-array" count="72">0.375 0.5 0.125 0.75 0.125 0.5 0.625 0.0 0.375 0.25 0.375 0.0 0.625 0.75 0.375 1.0 0.375 0.75 0.625 0.5 0.375 0.75 0.375 0.5 0.875 0.5 0.625 0.75 0.625 0.5 0.625 0.25 0.375 0.5 0.375 0.25 0.375 0.5 0.375 0.75 0.125 0.75 0.625 0.0 0.625 0.25 0.375 0.25 0.625 0.75 0.625 1.0 0.375 1.0 0.625 0.5 0.625 0.75 0.375 0.75 0.875 0.5 0.875 0.75 0.625 0.75 0.625 0.25 0.625 0.5 0.375 0.5</float_array>
+          <technique_common>
+            <accessor source="#line.004-mesh-uvs-array" count="36" stride="2">
+              <param name="S" type="float"/>
+              <param name="T" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <vertices id="line.004-mesh-vertices">
+          <input semantic="POSITION" source="#line.004-mesh-positions"/>
+        </vertices>
+        <triangles count="12" material="lineblack0.4-material">
+          <input semantic="VERTEX" source="#line.004-mesh-vertices" offset="0"/>
+          <input semantic="NORMAL" source="#line.004-mesh-normals" offset="1"/>
+          <input semantic="TEXCOORD" source="#line.004-mesh-uvs" offset="2" set="0"/>
+          <p>4 0 0 0 1 1 1 2 2 2 3 3 1 4 4 0 5 5 5 6 6 0 7 7 3 8 8 6 9 9 3 10 10 4 11 11 7 12 12 5 13 13 6 14 14 7 15 15 4 16 16 1 17 17 4 18 18 3 19 19 0 20 20 2 21 21 7 22 22 1 23 23 5 24 24 2 25 25 0 26 26 6 27 27 5 28 28 3 29 29 7 30 30 2 31 31 5 32 32 7 33 33 6 34 34 4 35 35</p>
+        </triangles>
+      </mesh>
+    </geometry>
+    <geometry id="line.005-mesh" name="line.005">
+      <mesh>
+        <source id="line.005-mesh-positions" name="positions">
+          <float_array id="line.005-mesh-positions-array" count="24">-150.02862548828125 -0.48000001907348633 -15.210000038146973 -150.02862548828125 0.019999980926513672 -15.210000038146973 -150.02862548828125 -0.48000001907348633 14.789999961853027 -135.02862548828125 -0.48000001907348633 -15.210000038146973 -135.02862548828125 0.019999980926513672 -15.210000038146973 -135.02862548828125 -0.48000001907348633 14.789999961853027 -135.02862548828125 0.019999980926513672 14.789999961853027 -150.02862548828125 0.019999980926513672 14.789999961853027</float_array>
+          <technique_common>
+            <accessor source="#line.005-mesh-positions-array" count="8" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <source id="line.005-mesh-normals" name="normals">
+          <float_array id="line.005-mesh-normals-array" count="108">0.0 0.0 -1.0 0.0 0.0 -1.0 0.0 0.0 -1.0 -1.0 0.0 0.0 -1.0 0.0 0.0 -1.0 0.0 0.0 0.0 -1.0 0.0 0.0 -1.0 0.0 0.0 -1.0 0.0 1.0 0.0 0.0 1.0 0.0 0.0 1.0 0.0 0.0 0.0 0.0 1.0 0.0 0.0 1.0 0.0 0.0 1.0 0.0 1.0 0.0 0.0 1.0 0.0 0.0 1.0 0.0 0.0 0.0 -1.0 0.0 0.0 -1.0 0.0 0.0 -1.0 -1.0 0.0 0.0 -1.0 0.0 0.0 -1.0 0.0 0.0 0.0 -1.0 0.0 0.0 -1.0 0.0 0.0 -1.0 0.0 1.0 0.0 0.0 1.0 0.0 0.0 1.0 0.0 0.0 0.0 0.0 1.0 0.0 0.0 1.0 0.0 0.0 1.0 0.0 1.0 0.0 0.0 1.0 0.0 0.0 1.0 0.0</float_array>
+          <technique_common>
+            <accessor source="#line.005-mesh-normals-array" count="36" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <source id="line.005-mesh-uvs" name="uvs">
+          <float_array id="line.005-mesh-uvs-array" count="72">0.375 0.5 0.125 0.75 0.125 0.5 0.625 0.0 0.375 0.25 0.375 0.0 0.625 0.75 0.375 1.0 0.375 0.75 0.625 0.5 0.375 0.75 0.375 0.5 0.875 0.5 0.625 0.75 0.625 0.5 0.625 0.25 0.375 0.5 0.375 0.25 0.375 0.5 0.375 0.75 0.125 0.75 0.625 0.0 0.625 0.25 0.375 0.25 0.625 0.75 0.625 1.0 0.375 1.0 0.625 0.5 0.625 0.75 0.375 0.75 0.875 0.5 0.875 0.75 0.625 0.75 0.625 0.25 0.625 0.5 0.375 0.5</float_array>
+          <technique_common>
+            <accessor source="#line.005-mesh-uvs-array" count="36" stride="2">
+              <param name="S" type="float"/>
+              <param name="T" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <vertices id="line.005-mesh-vertices">
+          <input semantic="POSITION" source="#line.005-mesh-positions"/>
+        </vertices>
+        <triangles count="12" material="lineblack0.5-material">
+          <input semantic="VERTEX" source="#line.005-mesh-vertices" offset="0"/>
+          <input semantic="NORMAL" source="#line.005-mesh-normals" offset="1"/>
+          <input semantic="TEXCOORD" source="#line.005-mesh-uvs" offset="2" set="0"/>
+          <p>4 0 0 0 1 1 1 2 2 2 3 3 1 4 4 0 5 5 5 6 6 0 7 7 3 8 8 6 9 9 3 10 10 4 11 11 7 12 12 5 13 13 6 14 14 7 15 15 4 16 16 1 17 17 4 18 18 3 19 19 0 20 20 2 21 21 7 22 22 1 23 23 5 24 24 2 25 25 0 26 26 6 27 27 5 28 28 3 29 29 7 30 30 2 31 31 5 32 32 7 33 33 6 34 34 4 35 35</p>
+        </triangles>
+      </mesh>
+    </geometry>
+    <geometry id="line.006-mesh" name="line.006">
+      <mesh>
+        <source id="line.006-mesh-positions" name="positions">
+          <float_array id="line.006-mesh-positions-array" count="24">-120.02862548828125 -0.48000001907348633 -15.210000038146973 -120.02862548828125 0.019999980926513672 -15.210000038146973 -120.02862548828125 -0.48000001907348633 14.789999961853027 -105.02862548828125 -0.48000001907348633 -15.210000038146973 -105.02862548828125 0.019999980926513672 -15.210000038146973 -105.02862548828125 -0.48000001907348633 14.789999961853027 -105.02862548828125 0.019999980926513672 14.789999961853027 -120.02862548828125 0.019999980926513672 14.789999961853027</float_array>
+          <technique_common>
+            <accessor source="#line.006-mesh-positions-array" count="8" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <source id="line.006-mesh-normals" name="normals">
+          <float_array id="line.006-mesh-normals-array" count="108">0.0 0.0 -1.0 0.0 0.0 -1.0 0.0 0.0 -1.0 -1.0 0.0 0.0 -1.0 0.0 0.0 -1.0 0.0 0.0 0.0 -1.0 0.0 0.0 -1.0 0.0 0.0 -1.0 0.0 1.0 0.0 0.0 1.0 0.0 0.0 1.0 0.0 0.0 0.0 0.0 1.0 0.0 0.0 1.0 0.0 0.0 1.0 0.0 1.0 0.0 0.0 1.0 0.0 0.0 1.0 0.0 0.0 0.0 -1.0 0.0 0.0 -1.0 0.0 0.0 -1.0 -1.0 0.0 0.0 -1.0 0.0 0.0 -1.0 0.0 0.0 0.0 -1.0 0.0 0.0 -1.0 0.0 0.0 -1.0 0.0 1.0 0.0 0.0 1.0 0.0 0.0 1.0 0.0 0.0 0.0 0.0 1.0 0.0 0.0 1.0 0.0 0.0 1.0 0.0 1.0 0.0 0.0 1.0 0.0 0.0 1.0 0.0</float_array>
+          <technique_common>
+            <accessor source="#line.006-mesh-normals-array" count="36" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <source id="line.006-mesh-uvs" name="uvs">
+          <float_array id="line.006-mesh-uvs-array" count="72">0.375 0.5 0.125 0.75 0.125 0.5 0.625 0.0 0.375 0.25 0.375 0.0 0.625 0.75 0.375 1.0 0.375 0.75 0.625 0.5 0.375 0.75 0.375 0.5 0.875 0.5 0.625 0.75 0.625 0.5 0.625 0.25 0.375 0.5 0.375 0.25 0.375 0.5 0.375 0.75 0.125 0.75 0.625 0.0 0.625 0.25 0.375 0.25 0.625 0.75 0.625 1.0 0.375 1.0 0.625 0.5 0.625 0.75 0.375 0.75 0.875 0.5 0.875 0.75 0.625 0.75 0.625 0.25 0.625 0.5 0.375 0.5</float_array>
+          <technique_common>
+            <accessor source="#line.006-mesh-uvs-array" count="36" stride="2">
+              <param name="S" type="float"/>
+              <param name="T" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <vertices id="line.006-mesh-vertices">
+          <input semantic="POSITION" source="#line.006-mesh-positions"/>
+        </vertices>
+        <triangles count="12" material="lineblack0.6-material">
+          <input semantic="VERTEX" source="#line.006-mesh-vertices" offset="0"/>
+          <input semantic="NORMAL" source="#line.006-mesh-normals" offset="1"/>
+          <input semantic="TEXCOORD" source="#line.006-mesh-uvs" offset="2" set="0"/>
+          <p>4 0 0 0 1 1 1 2 2 2 3 3 1 4 4 0 5 5 5 6 6 0 7 7 3 8 8 6 9 9 3 10 10 4 11 11 7 12 12 5 13 13 6 14 14 7 15 15 4 16 16 1 17 17 4 18 18 3 19 19 0 20 20 2 21 21 7 22 22 1 23 23 5 24 24 2 25 25 0 26 26 6 27 27 5 28 28 3 29 29 7 30 30 2 31 31 5 32 32 7 33 33 6 34 34 4 35 35</p>
+        </triangles>
+      </mesh>
+    </geometry>
+    <geometry id="line.007-mesh" name="line.007">
+      <mesh>
+        <source id="line.007-mesh-positions" name="positions">
+          <float_array id="line.007-mesh-positions-array" count="24">-90.02862548828125 -0.48000001907348633 -15.210000038146973 -90.02862548828125 0.019999980926513672 -15.210000038146973 -90.02862548828125 -0.48000001907348633 14.789999961853027 -75.02862548828125 -0.48000001907348633 -15.210000038146973 -75.02862548828125 0.019999980926513672 -15.210000038146973 -75.02862548828125 -0.48000001907348633 14.789999961853027 -75.02862548828125 0.019999980926513672 14.789999961853027 -90.02862548828125 0.019999980926513672 14.789999961853027</float_array>
+          <technique_common>
+            <accessor source="#line.007-mesh-positions-array" count="8" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <source id="line.007-mesh-normals" name="normals">
+          <float_array id="line.007-mesh-normals-array" count="108">0.0 0.0 -1.0 0.0 0.0 -1.0 0.0 0.0 -1.0 -1.0 0.0 0.0 -1.0 0.0 0.0 -1.0 0.0 0.0 0.0 -1.0 0.0 0.0 -1.0 0.0 0.0 -1.0 0.0 1.0 0.0 0.0 1.0 0.0 0.0 1.0 0.0 0.0 0.0 0.0 1.0 0.0 0.0 1.0 0.0 0.0 1.0 0.0 1.0 0.0 0.0 1.0 0.0 0.0 1.0 0.0 0.0 0.0 -1.0 0.0 0.0 -1.0 0.0 0.0 -1.0 -1.0 0.0 0.0 -1.0 0.0 0.0 -1.0 0.0 0.0 0.0 -1.0 0.0 0.0 -1.0 0.0 0.0 -1.0 0.0 1.0 0.0 0.0 1.0 0.0 0.0 1.0 0.0 0.0 0.0 0.0 1.0 0.0 0.0 1.0 0.0 0.0 1.0 0.0 1.0 0.0 0.0 1.0 0.0 0.0 1.0 0.0</float_array>
+          <technique_common>
+            <accessor source="#line.007-mesh-normals-array" count="36" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <source id="line.007-mesh-uvs" name="uvs">
+          <float_array id="line.007-mesh-uvs-array" count="72">0.375 0.5 0.125 0.75 0.125 0.5 0.625 0.0 0.375 0.25 0.375 0.0 0.625 0.75 0.375 1.0 0.375 0.75 0.625 0.5 0.375 0.75 0.375 0.5 0.875 0.5 0.625 0.75 0.625 0.5 0.625 0.25 0.375 0.5 0.375 0.25 0.375 0.5 0.375 0.75 0.125 0.75 0.625 0.0 0.625 0.25 0.375 0.25 0.625 0.75 0.625 1.0 0.375 1.0 0.625 0.5 0.625 0.75 0.375 0.75 0.875 0.5 0.875 0.75 0.625 0.75 0.625 0.25 0.625 0.5 0.375 0.5</float_array>
+          <technique_common>
+            <accessor source="#line.007-mesh-uvs-array" count="36" stride="2">
+              <param name="S" type="float"/>
+              <param name="T" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <vertices id="line.007-mesh-vertices">
+          <input semantic="POSITION" source="#line.007-mesh-positions"/>
+        </vertices>
+        <triangles count="12" material="lineblack0.7-material">
+          <input semantic="VERTEX" source="#line.007-mesh-vertices" offset="0"/>
+          <input semantic="NORMAL" source="#line.007-mesh-normals" offset="1"/>
+          <input semantic="TEXCOORD" source="#line.007-mesh-uvs" offset="2" set="0"/>
+          <p>4 0 0 0 1 1 1 2 2 2 3 3 1 4 4 0 5 5 5 6 6 0 7 7 3 8 8 6 9 9 3 10 10 4 11 11 7 12 12 5 13 13 6 14 14 7 15 15 4 16 16 1 17 17 4 18 18 3 19 19 0 20 20 2 21 21 7 22 22 1 23 23 5 24 24 2 25 25 0 26 26 6 27 27 5 28 28 3 29 29 7 30 30 2 31 31 5 32 32 7 33 33 6 34 34 4 35 35</p>
+        </triangles>
+      </mesh>
+    </geometry>
+    <geometry id="line.008-mesh" name="line.008">
+      <mesh>
+        <source id="line.008-mesh-positions" name="positions">
+          <float_array id="line.008-mesh-positions-array" count="24">-60.02862548828125 -0.48000001907348633 -15.210000038146973 -60.02862548828125 0.019999980926513672 -15.210000038146973 -60.02862548828125 -0.48000001907348633 14.789999961853027 -45.02862548828125 -0.48000001907348633 -15.210000038146973 -45.02862548828125 0.019999980926513672 -15.210000038146973 -45.02862548828125 -0.48000001907348633 14.789999961853027 -45.02862548828125 0.019999980926513672 14.789999961853027 -60.02862548828125 0.019999980926513672 14.789999961853027</float_array>
+          <technique_common>
+            <accessor source="#line.008-mesh-positions-array" count="8" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <source id="line.008-mesh-normals" name="normals">
+          <float_array id="line.008-mesh-normals-array" count="108">0.0 0.0 -1.0 0.0 0.0 -1.0 0.0 0.0 -1.0 -1.0 0.0 0.0 -1.0 0.0 0.0 -1.0 0.0 0.0 0.0 -1.0 0.0 0.0 -1.0 0.0 0.0 -1.0 0.0 1.0 0.0 0.0 1.0 0.0 0.0 1.0 0.0 0.0 0.0 0.0 1.0 0.0 0.0 1.0 0.0 0.0 1.0 0.0 1.0 0.0 0.0 1.0 0.0 0.0 1.0 0.0 0.0 0.0 -1.0 0.0 0.0 -1.0 0.0 0.0 -1.0 -1.0 0.0 0.0 -1.0 0.0 0.0 -1.0 0.0 0.0 0.0 -1.0 0.0 0.0 -1.0 0.0 0.0 -1.0 0.0 1.0 0.0 0.0 1.0 0.0 0.0 1.0 0.0 0.0 0.0 0.0 1.0 0.0 0.0 1.0 0.0 0.0 1.0 0.0 1.0 0.0 0.0 1.0 0.0 0.0 1.0 0.0</float_array>
+          <technique_common>
+            <accessor source="#line.008-mesh-normals-array" count="36" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <source id="line.008-mesh-uvs" name="uvs">
+          <float_array id="line.008-mesh-uvs-array" count="72">0.375 0.5 0.125 0.75 0.125 0.5 0.625 0.0 0.375 0.25 0.375 0.0 0.625 0.75 0.375 1.0 0.375 0.75 0.625 0.5 0.375 0.75 0.375 0.5 0.875 0.5 0.625 0.75 0.625 0.5 0.625 0.25 0.375 0.5 0.375 0.25 0.375 0.5 0.375 0.75 0.125 0.75 0.625 0.0 0.625 0.25 0.375 0.25 0.625 0.75 0.625 1.0 0.375 1.0 0.625 0.5 0.625 0.75 0.375 0.75 0.875 0.5 0.875 0.75 0.625 0.75 0.625 0.25 0.625 0.5 0.375 0.5</float_array>
+          <technique_common>
+            <accessor source="#line.008-mesh-uvs-array" count="36" stride="2">
+              <param name="S" type="float"/>
+              <param name="T" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <vertices id="line.008-mesh-vertices">
+          <input semantic="POSITION" source="#line.008-mesh-positions"/>
+        </vertices>
+        <triangles count="12" material="lineblack0.8-material">
+          <input semantic="VERTEX" source="#line.008-mesh-vertices" offset="0"/>
+          <input semantic="NORMAL" source="#line.008-mesh-normals" offset="1"/>
+          <input semantic="TEXCOORD" source="#line.008-mesh-uvs" offset="2" set="0"/>
+          <p>4 0 0 0 1 1 1 2 2 2 3 3 1 4 4 0 5 5 5 6 6 0 7 7 3 8 8 6 9 9 3 10 10 4 11 11 7 12 12 5 13 13 6 14 14 7 15 15 4 16 16 1 17 17 4 18 18 3 19 19 0 20 20 2 21 21 7 22 22 1 23 23 5 24 24 2 25 25 0 26 26 6 27 27 5 28 28 3 29 29 7 30 30 2 31 31 5 32 32 7 33 33 6 34 34 4 35 35</p>
+        </triangles>
+      </mesh>
+    </geometry>
+    <geometry id="line.009-mesh" name="line.009">
+      <mesh>
+        <source id="line.009-mesh-positions" name="positions">
+          <float_array id="line.009-mesh-positions-array" count="24">-30.02862548828125 -0.48000001907348633 -15.210000038146973 -30.02862548828125 0.019999980926513672 -15.210000038146973 -30.02862548828125 -0.48000001907348633 14.789999961853027 -15.02862548828125 -0.48000001907348633 -15.210000038146973 -15.02862548828125 0.019999980926513672 -15.210000038146973 -15.02862548828125 -0.48000001907348633 14.789999961853027 -15.02862548828125 0.019999980926513672 14.789999961853027 -30.02862548828125 0.019999980926513672 14.789999961853027</float_array>
+          <technique_common>
+            <accessor source="#line.009-mesh-positions-array" count="8" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <source id="line.009-mesh-normals" name="normals">
+          <float_array id="line.009-mesh-normals-array" count="108">0.0 0.0 -1.0 0.0 0.0 -1.0 0.0 0.0 -1.0 -1.0 0.0 0.0 -1.0 0.0 0.0 -1.0 0.0 0.0 0.0 -1.0 0.0 0.0 -1.0 0.0 0.0 -1.0 0.0 1.0 0.0 0.0 1.0 0.0 0.0 1.0 0.0 0.0 0.0 0.0 1.0 0.0 0.0 1.0 0.0 0.0 1.0 0.0 1.0 0.0 0.0 1.0 0.0 0.0 1.0 0.0 0.0 0.0 -1.0 0.0 0.0 -1.0 0.0 0.0 -1.0 -1.0 0.0 0.0 -1.0 0.0 0.0 -1.0 0.0 0.0 0.0 -1.0 0.0 0.0 -1.0 0.0 0.0 -1.0 0.0 1.0 0.0 0.0 1.0 0.0 0.0 1.0 0.0 0.0 0.0 0.0 1.0 0.0 0.0 1.0 0.0 0.0 1.0 0.0 1.0 0.0 0.0 1.0 0.0 0.0 1.0 0.0</float_array>
+          <technique_common>
+            <accessor source="#line.009-mesh-normals-array" count="36" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <source id="line.009-mesh-uvs" name="uvs">
+          <float_array id="line.009-mesh-uvs-array" count="72">0.375 0.5 0.125 0.75 0.125 0.5 0.625 0.0 0.375 0.25 0.375 0.0 0.625 0.75 0.375 1.0 0.375 0.75 0.625 0.5 0.375 0.75 0.375 0.5 0.875 0.5 0.625 0.75 0.625 0.5 0.625 0.25 0.375 0.5 0.375 0.25 0.375 0.5 0.375 0.75 0.125 0.75 0.625 0.0 0.625 0.25 0.375 0.25 0.625 0.75 0.625 1.0 0.375 1.0 0.625 0.5 0.625 0.75 0.375 0.75 0.875 0.5 0.875 0.75 0.625 0.75 0.625 0.25 0.625 0.5 0.375 0.5</float_array>
+          <technique_common>
+            <accessor source="#line.009-mesh-uvs-array" count="36" stride="2">
+              <param name="S" type="float"/>
+              <param name="T" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <vertices id="line.009-mesh-vertices">
+          <input semantic="POSITION" source="#line.009-mesh-positions"/>
+        </vertices>
+        <triangles count="12" material="lineblack0.9-material">
+          <input semantic="VERTEX" source="#line.009-mesh-vertices" offset="0"/>
+          <input semantic="NORMAL" source="#line.009-mesh-normals" offset="1"/>
+          <input semantic="TEXCOORD" source="#line.009-mesh-uvs" offset="2" set="0"/>
+          <p>4 0 0 0 1 1 1 2 2 2 3 3 1 4 4 0 5 5 5 6 6 0 7 7 3 8 8 6 9 9 3 10 10 4 11 11 7 12 12 5 13 13 6 14 14 7 15 15 4 16 16 1 17 17 4 18 18 3 19 19 0 20 20 2 21 21 7 22 22 1 23 23 5 24 24 2 25 25 0 26 26 6 27 27 5 28 28 3 29 29 7 30 30 2 31 31 5 32 32 7 33 33 6 34 34 4 35 35</p>
+        </triangles>
+      </mesh>
+    </geometry>
+    <geometry id="line.010-mesh" name="line.010">
+      <mesh>
+        <source id="line.010-mesh-positions" name="positions">
+          <float_array id="line.010-mesh-positions-array" count="24">-0.02862548828125 -0.48000001907348633 -15.210000038146973 -0.02862548828125 0.019999980926513672 -15.210000038146973 -0.02862548828125 -0.48000001907348633 14.789999961853027 14.97137451171875 -0.48000001907348633 -15.210000038146973 14.97137451171875 0.019999980926513672 -15.210000038146973 14.97137451171875 -0.48000001907348633 14.789999961853027 14.97137451171875 0.019999980926513672 14.789999961853027 -0.02862548828125 0.019999980926513672 14.789999961853027</float_array>
+          <technique_common>
+            <accessor source="#line.010-mesh-positions-array" count="8" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <source id="line.010-mesh-normals" name="normals">
+          <float_array id="line.010-mesh-normals-array" count="108">0.0 0.0 -1.0 0.0 0.0 -1.0 0.0 0.0 -1.0 -1.0 0.0 0.0 -1.0 0.0 0.0 -1.0 0.0 0.0 0.0 -1.0 0.0 0.0 -1.0 0.0 0.0 -1.0 0.0 1.0 0.0 0.0 1.0 0.0 0.0 1.0 0.0 0.0 0.0 0.0 1.0 0.0 0.0 1.0 0.0 0.0 1.0 0.0 1.0 0.0 0.0 1.0 0.0 0.0 1.0 0.0 0.0 0.0 -1.0 0.0 0.0 -1.0 0.0 0.0 -1.0 -1.0 0.0 0.0 -1.0 0.0 0.0 -1.0 0.0 0.0 0.0 -1.0 0.0 0.0 -1.0 0.0 0.0 -1.0 0.0 1.0 0.0 0.0 1.0 0.0 0.0 1.0 0.0 0.0 0.0 0.0 1.0 0.0 0.0 1.0 0.0 0.0 1.0 0.0 1.0 0.0 0.0 1.0 0.0 0.0 1.0 0.0</float_array>
+          <technique_common>
+            <accessor source="#line.010-mesh-normals-array" count="36" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <source id="line.010-mesh-uvs" name="uvs">
+          <float_array id="line.010-mesh-uvs-array" count="72">0.375 0.5 0.125 0.75 0.125 0.5 0.625 0.0 0.375 0.25 0.375 0.0 0.625 0.75 0.375 1.0 0.375 0.75 0.625 0.5 0.375 0.75 0.375 0.5 0.875 0.5 0.625 0.75 0.625 0.5 0.625 0.25 0.375 0.5 0.375 0.25 0.375 0.5 0.375 0.75 0.125 0.75 0.625 0.0 0.625 0.25 0.375 0.25 0.625 0.75 0.625 1.0 0.375 1.0 0.625 0.5 0.625 0.75 0.375 0.75 0.875 0.5 0.875 0.75 0.625 0.75 0.625 0.25 0.625 0.5 0.375 0.5</float_array>
+          <technique_common>
+            <accessor source="#line.010-mesh-uvs-array" count="36" stride="2">
+              <param name="S" type="float"/>
+              <param name="T" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <vertices id="line.010-mesh-vertices">
+          <input semantic="POSITION" source="#line.010-mesh-positions"/>
+        </vertices>
+        <triangles count="12" material="lineblack1.0-material">
+          <input semantic="VERTEX" source="#line.010-mesh-vertices" offset="0"/>
+          <input semantic="NORMAL" source="#line.010-mesh-normals" offset="1"/>
+          <input semantic="TEXCOORD" source="#line.010-mesh-uvs" offset="2" set="0"/>
+          <p>4 0 0 0 1 1 1 2 2 2 3 3 1 4 4 0 5 5 5 6 6 0 7 7 3 8 8 6 9 9 3 10 10 4 11 11 7 12 12 5 13 13 6 14 14 7 15 15 4 16 16 1 17 17 4 18 18 3 19 19 0 20 20 2 21 21 7 22 22 1 23 23 5 24 24 2 25 25 0 26 26 6 27 27 5 28 28 3 29 29 7 30 30 2 31 31 5 32 32 7 33 33 6 34 34 4 35 35</p>
+        </triangles>
+      </mesh>
+    </geometry>
+    <geometry id="line.011-mesh" name="line.011">
+      <mesh>
+        <source id="line.011-mesh-positions" name="positions">
+          <float_array id="line.011-mesh-positions-array" count="24">29.97137451171875 -0.48000001907348633 -15.210000038146973 29.97137451171875 0.019999980926513672 -15.210000038146973 29.97137451171875 -0.48000001907348633 14.789999961853027 44.97137451171875 -0.48000001907348633 -15.210000038146973 44.97137451171875 0.019999980926513672 -15.210000038146973 44.97137451171875 -0.48000001907348633 14.789999961853027 44.97137451171875 0.019999980926513672 14.789999961853027 29.97137451171875 0.019999980926513672 14.789999961853027</float_array>
+          <technique_common>
+            <accessor source="#line.011-mesh-positions-array" count="8" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <source id="line.011-mesh-normals" name="normals">
+          <float_array id="line.011-mesh-normals-array" count="108">0.0 0.0 -1.0 0.0 0.0 -1.0 0.0 0.0 -1.0 -1.0 0.0 0.0 -1.0 0.0 0.0 -1.0 0.0 0.0 0.0 -1.0 0.0 0.0 -1.0 0.0 0.0 -1.0 0.0 1.0 0.0 0.0 1.0 0.0 0.0 1.0 0.0 0.0 0.0 0.0 1.0 0.0 0.0 1.0 0.0 0.0 1.0 0.0 1.0 0.0 0.0 1.0 0.0 0.0 1.0 0.0 0.0 0.0 -1.0 0.0 0.0 -1.0 0.0 0.0 -1.0 -1.0 0.0 0.0 -1.0 0.0 0.0 -1.0 0.0 0.0 0.0 -1.0 0.0 0.0 -1.0 0.0 0.0 -1.0 0.0 1.0 0.0 0.0 1.0 0.0 0.0 1.0 0.0 0.0 0.0 0.0 1.0 0.0 0.0 1.0 0.0 0.0 1.0 0.0 1.0 0.0 0.0 1.0 0.0 0.0 1.0 0.0</float_array>
+          <technique_common>
+            <accessor source="#line.011-mesh-normals-array" count="36" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <source id="line.011-mesh-uvs" name="uvs">
+          <float_array id="line.011-mesh-uvs-array" count="72">0.375 0.5 0.125 0.75 0.125 0.5 0.625 0.0 0.375 0.25 0.375 0.0 0.625 0.75 0.375 1.0 0.375 0.75 0.625 0.5 0.375 0.75 0.375 0.5 0.875 0.5 0.625 0.75 0.625 0.5 0.625 0.25 0.375 0.5 0.375 0.25 0.375 0.5 0.375 0.75 0.125 0.75 0.625 0.0 0.625 0.25 0.375 0.25 0.625 0.75 0.625 1.0 0.375 1.0 0.625 0.5 0.625 0.75 0.375 0.75 0.875 0.5 0.875 0.75 0.625 0.75 0.625 0.25 0.625 0.5 0.375 0.5</float_array>
+          <technique_common>
+            <accessor source="#line.011-mesh-uvs-array" count="36" stride="2">
+              <param name="S" type="float"/>
+              <param name="T" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <vertices id="line.011-mesh-vertices">
+          <input semantic="POSITION" source="#line.011-mesh-positions"/>
+        </vertices>
+        <triangles count="12" material="lineblack1.1-material">
+          <input semantic="VERTEX" source="#line.011-mesh-vertices" offset="0"/>
+          <input semantic="NORMAL" source="#line.011-mesh-normals" offset="1"/>
+          <input semantic="TEXCOORD" source="#line.011-mesh-uvs" offset="2" set="0"/>
+          <p>4 0 0 0 1 1 1 2 2 2 3 3 1 4 4 0 5 5 5 6 6 0 7 7 3 8 8 6 9 9 3 10 10 4 11 11 7 12 12 5 13 13 6 14 14 7 15 15 4 16 16 1 17 17 4 18 18 3 19 19 0 20 20 2 21 21 7 22 22 1 23 23 5 24 24 2 25 25 0 26 26 6 27 27 5 28 28 3 29 29 7 30 30 2 31 31 5 32 32 7 33 33 6 34 34 4 35 35</p>
+        </triangles>
+      </mesh>
+    </geometry>
+    <geometry id="line.012-mesh" name="line.012">
+      <mesh>
+        <source id="line.012-mesh-positions" name="positions">
+          <float_array id="line.012-mesh-positions-array" count="24">59.97137451171875 -0.48000001907348633 -15.210000038146973 59.97137451171875 0.019999980926513672 -15.210000038146973 59.97137451171875 -0.48000001907348633 14.789999961853027 74.97137451171875 -0.48000001907348633 -15.210000038146973 74.97137451171875 0.019999980926513672 -15.210000038146973 74.97137451171875 -0.48000001907348633 14.789999961853027 74.97137451171875 0.019999980926513672 14.789999961853027 59.97137451171875 0.019999980926513672 14.789999961853027</float_array>
+          <technique_common>
+            <accessor source="#line.012-mesh-positions-array" count="8" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <source id="line.012-mesh-normals" name="normals">
+          <float_array id="line.012-mesh-normals-array" count="108">0.0 0.0 -1.0 0.0 0.0 -1.0 0.0 0.0 -1.0 -1.0 0.0 0.0 -1.0 0.0 0.0 -1.0 0.0 0.0 0.0 -1.0 0.0 0.0 -1.0 0.0 0.0 -1.0 0.0 1.0 0.0 0.0 1.0 0.0 0.0 1.0 0.0 0.0 0.0 0.0 1.0 0.0 0.0 1.0 0.0 0.0 1.0 0.0 1.0 0.0 0.0 1.0 0.0 0.0 1.0 0.0 0.0 0.0 -1.0 0.0 0.0 -1.0 0.0 0.0 -1.0 -1.0 0.0 0.0 -1.0 0.0 0.0 -1.0 0.0 0.0 0.0 -1.0 0.0 0.0 -1.0 0.0 0.0 -1.0 0.0 1.0 0.0 0.0 1.0 0.0 0.0 1.0 0.0 0.0 0.0 0.0 1.0 0.0 0.0 1.0 0.0 0.0 1.0 0.0 1.0 0.0 0.0 1.0 0.0 0.0 1.0 0.0</float_array>
+          <technique_common>
+            <accessor source="#line.012-mesh-normals-array" count="36" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <source id="line.012-mesh-uvs" name="uvs">
+          <float_array id="line.012-mesh-uvs-array" count="72">0.375 0.5 0.125 0.75 0.125 0.5 0.625 0.0 0.375 0.25 0.375 0.0 0.625 0.75 0.375 1.0 0.375 0.75 0.625 0.5 0.375 0.75 0.375 0.5 0.875 0.5 0.625 0.75 0.625 0.5 0.625 0.25 0.375 0.5 0.375 0.25 0.375 0.5 0.375 0.75 0.125 0.75 0.625 0.0 0.625 0.25 0.375 0.25 0.625 0.75 0.625 1.0 0.375 1.0 0.625 0.5 0.625 0.75 0.375 0.75 0.875 0.5 0.875 0.75 0.625 0.75 0.625 0.25 0.625 0.5 0.375 0.5</float_array>
+          <technique_common>
+            <accessor source="#line.012-mesh-uvs-array" count="36" stride="2">
+              <param name="S" type="float"/>
+              <param name="T" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <vertices id="line.012-mesh-vertices">
+          <input semantic="POSITION" source="#line.012-mesh-positions"/>
+        </vertices>
+        <triangles count="12" material="lineblack1.2-material">
+          <input semantic="VERTEX" source="#line.012-mesh-vertices" offset="0"/>
+          <input semantic="NORMAL" source="#line.012-mesh-normals" offset="1"/>
+          <input semantic="TEXCOORD" source="#line.012-mesh-uvs" offset="2" set="0"/>
+          <p>4 0 0 0 1 1 1 2 2 2 3 3 1 4 4 0 5 5 5 6 6 0 7 7 3 8 8 6 9 9 3 10 10 4 11 11 7 12 12 5 13 13 6 14 14 7 15 15 4 16 16 1 17 17 4 18 18 3 19 19 0 20 20 2 21 21 7 22 22 1 23 23 5 24 24 2 25 25 0 26 26 6 27 27 5 28 28 3 29 29 7 30 30 2 31 31 5 32 32 7 33 33 6 34 34 4 35 35</p>
+        </triangles>
+      </mesh>
+    </geometry>
+    <geometry id="line.013-mesh" name="line.013">
+      <mesh>
+        <source id="line.013-mesh-positions" name="positions">
+          <float_array id="line.013-mesh-positions-array" count="24">89.97137451171875 -0.48000001907348633 -15.210000038146973 89.97137451171875 0.019999980926513672 -15.210000038146973 89.97137451171875 -0.48000001907348633 14.789999961853027 104.97137451171875 -0.48000001907348633 -15.210000038146973 104.97137451171875 0.019999980926513672 -15.210000038146973 104.97137451171875 -0.48000001907348633 14.789999961853027 104.97137451171875 0.019999980926513672 14.789999961853027 89.97137451171875 0.019999980926513672 14.789999961853027</float_array>
+          <technique_common>
+            <accessor source="#line.013-mesh-positions-array" count="8" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <source id="line.013-mesh-normals" name="normals">
+          <float_array id="line.013-mesh-normals-array" count="108">0.0 0.0 -1.0 0.0 0.0 -1.0 0.0 0.0 -1.0 -1.0 0.0 0.0 -1.0 0.0 0.0 -1.0 0.0 0.0 0.0 -1.0 0.0 0.0 -1.0 0.0 0.0 -1.0 0.0 1.0 0.0 0.0 1.0 0.0 0.0 1.0 0.0 0.0 0.0 0.0 1.0 0.0 0.0 1.0 0.0 0.0 1.0 0.0 1.0 0.0 0.0 1.0 0.0 0.0 1.0 0.0 0.0 0.0 -1.0 0.0 0.0 -1.0 0.0 0.0 -1.0 -1.0 0.0 0.0 -1.0 0.0 0.0 -1.0 0.0 0.0 0.0 -1.0 0.0 0.0 -1.0 0.0 0.0 -1.0 0.0 1.0 0.0 0.0 1.0 0.0 0.0 1.0 0.0 0.0 0.0 0.0 1.0 0.0 0.0 1.0 0.0 0.0 1.0 0.0 1.0 0.0 0.0 1.0 0.0 0.0 1.0 0.0</float_array>
+          <technique_common>
+            <accessor source="#line.013-mesh-normals-array" count="36" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <source id="line.013-mesh-uvs" name="uvs">
+          <float_array id="line.013-mesh-uvs-array" count="72">0.375 0.5 0.125 0.75 0.125 0.5 0.625 0.0 0.375 0.25 0.375 0.0 0.625 0.75 0.375 1.0 0.375 0.75 0.625 0.5 0.375 0.75 0.375 0.5 0.875 0.5 0.625 0.75 0.625 0.5 0.625 0.25 0.375 0.5 0.375 0.25 0.375 0.5 0.375 0.75 0.125 0.75 0.625 0.0 0.625 0.25 0.375 0.25 0.625 0.75 0.625 1.0 0.375 1.0 0.625 0.5 0.625 0.75 0.375 0.75 0.875 0.5 0.875 0.75 0.625 0.75 0.625 0.25 0.625 0.5 0.375 0.5</float_array>
+          <technique_common>
+            <accessor source="#line.013-mesh-uvs-array" count="36" stride="2">
+              <param name="S" type="float"/>
+              <param name="T" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <vertices id="line.013-mesh-vertices">
+          <input semantic="POSITION" source="#line.013-mesh-positions"/>
+        </vertices>
+        <triangles count="12" material="lineblack1.3-material">
+          <input semantic="VERTEX" source="#line.013-mesh-vertices" offset="0"/>
+          <input semantic="NORMAL" source="#line.013-mesh-normals" offset="1"/>
+          <input semantic="TEXCOORD" source="#line.013-mesh-uvs" offset="2" set="0"/>
+          <p>4 0 0 0 1 1 1 2 2 2 3 3 1 4 4 0 5 5 5 6 6 0 7 7 3 8 8 6 9 9 3 10 10 4 11 11 7 12 12 5 13 13 6 14 14 7 15 15 4 16 16 1 17 17 4 18 18 3 19 19 0 20 20 2 21 21 7 22 22 1 23 23 5 24 24 2 25 25 0 26 26 6 27 27 5 28 28 3 29 29 7 30 30 2 31 31 5 32 32 7 33 33 6 34 34 4 35 35</p>
+        </triangles>
+      </mesh>
+    </geometry>
+    <geometry id="line.014-mesh" name="line.014">
+      <mesh>
+        <source id="line.014-mesh-positions" name="positions">
+          <float_array id="line.014-mesh-positions-array" count="24">119.97137451171875 -0.48000001907348633 -15.210000038146973 119.97137451171875 0.019999980926513672 -15.210000038146973 119.97137451171875 -0.48000001907348633 14.789999961853027 134.97137451171875 -0.48000001907348633 -15.210000038146973 134.97137451171875 0.019999980926513672 -15.210000038146973 134.97137451171875 -0.48000001907348633 14.789999961853027 134.97137451171875 0.019999980926513672 14.789999961853027 119.97137451171875 0.019999980926513672 14.789999961853027</float_array>
+          <technique_common>
+            <accessor source="#line.014-mesh-positions-array" count="8" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <source id="line.014-mesh-normals" name="normals">
+          <float_array id="line.014-mesh-normals-array" count="108">0.0 0.0 -1.0 0.0 0.0 -1.0 0.0 0.0 -1.0 -1.0 0.0 0.0 -1.0 0.0 0.0 -1.0 0.0 0.0 0.0 -1.0 0.0 0.0 -1.0 0.0 0.0 -1.0 0.0 1.0 0.0 0.0 1.0 0.0 0.0 1.0 0.0 0.0 0.0 0.0 1.0 0.0 0.0 1.0 0.0 0.0 1.0 0.0 1.0 0.0 0.0 1.0 0.0 0.0 1.0 0.0 0.0 0.0 -1.0 0.0 0.0 -1.0 0.0 0.0 -1.0 -1.0 0.0 0.0 -1.0 0.0 0.0 -1.0 0.0 0.0 0.0 -1.0 0.0 0.0 -1.0 0.0 0.0 -1.0 0.0 1.0 0.0 0.0 1.0 0.0 0.0 1.0 0.0 0.0 0.0 0.0 1.0 0.0 0.0 1.0 0.0 0.0 1.0 0.0 1.0 0.0 0.0 1.0 0.0 0.0 1.0 0.0</float_array>
+          <technique_common>
+            <accessor source="#line.014-mesh-normals-array" count="36" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <source id="line.014-mesh-uvs" name="uvs">
+          <float_array id="line.014-mesh-uvs-array" count="72">0.375 0.5 0.125 0.75 0.125 0.5 0.625 0.0 0.375 0.25 0.375 0.0 0.625 0.75 0.375 1.0 0.375 0.75 0.625 0.5 0.375 0.75 0.375 0.5 0.875 0.5 0.625 0.75 0.625 0.5 0.625 0.25 0.375 0.5 0.375 0.25 0.375 0.5 0.375 0.75 0.125 0.75 0.625 0.0 0.625 0.25 0.375 0.25 0.625 0.75 0.625 1.0 0.375 1.0 0.625 0.5 0.625 0.75 0.375 0.75 0.875 0.5 0.875 0.75 0.625 0.75 0.625 0.25 0.625 0.5 0.375 0.5</float_array>
+          <technique_common>
+            <accessor source="#line.014-mesh-uvs-array" count="36" stride="2">
+              <param name="S" type="float"/>
+              <param name="T" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <vertices id="line.014-mesh-vertices">
+          <input semantic="POSITION" source="#line.014-mesh-positions"/>
+        </vertices>
+        <triangles count="12" material="lineblack1.4-material">
+          <input semantic="VERTEX" source="#line.014-mesh-vertices" offset="0"/>
+          <input semantic="NORMAL" source="#line.014-mesh-normals" offset="1"/>
+          <input semantic="TEXCOORD" source="#line.014-mesh-uvs" offset="2" set="0"/>
+          <p>4 0 0 0 1 1 1 2 2 2 3 3 1 4 4 0 5 5 5 6 6 0 7 7 3 8 8 6 9 9 3 10 10 4 11 11 7 12 12 5 13 13 6 14 14 7 15 15 4 16 16 1 17 17 4 18 18 3 19 19 0 20 20 2 21 21 7 22 22 1 23 23 5 24 24 2 25 25 0 26 26 6 27 27 5 28 28 3 29 29 7 30 30 2 31 31 5 32 32 7 33 33 6 34 34 4 35 35</p>
+        </triangles>
+      </mesh>
+    </geometry>
+    <geometry id="line.015-mesh" name="line.015">
+      <mesh>
+        <source id="line.015-mesh-positions" name="positions">
+          <float_array id="line.015-mesh-positions-array" count="24">149.97137451171875 -0.48000001907348633 -15.210000038146973 149.97137451171875 0.019999980926513672 -15.210000038146973 149.97137451171875 -0.48000001907348633 14.789999961853027 164.97137451171875 -0.48000001907348633 -15.210000038146973 164.97137451171875 0.019999980926513672 -15.210000038146973 164.97137451171875 -0.48000001907348633 14.789999961853027 164.97137451171875 0.019999980926513672 14.789999961853027 149.97137451171875 0.019999980926513672 14.789999961853027</float_array>
+          <technique_common>
+            <accessor source="#line.015-mesh-positions-array" count="8" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <source id="line.015-mesh-normals" name="normals">
+          <float_array id="line.015-mesh-normals-array" count="108">0.0 0.0 -1.0 0.0 0.0 -1.0 0.0 0.0 -1.0 -1.0 0.0 0.0 -1.0 0.0 0.0 -1.0 0.0 0.0 0.0 -1.0 0.0 0.0 -1.0 0.0 0.0 -1.0 0.0 1.0 0.0 0.0 1.0 0.0 0.0 1.0 0.0 0.0 0.0 0.0 1.0 0.0 0.0 1.0 0.0 0.0 1.0 0.0 1.0 0.0 0.0 1.0 0.0 0.0 1.0 0.0 0.0 0.0 -1.0 0.0 0.0 -1.0 0.0 0.0 -1.0 -1.0 0.0 0.0 -1.0 0.0 0.0 -1.0 0.0 0.0 0.0 -1.0 0.0 0.0 -1.0 0.0 0.0 -1.0 0.0 1.0 0.0 0.0 1.0 0.0 0.0 1.0 0.0 0.0 0.0 0.0 1.0 0.0 0.0 1.0 0.0 0.0 1.0 0.0 1.0 0.0 0.0 1.0 0.0 0.0 1.0 0.0</float_array>
+          <technique_common>
+            <accessor source="#line.015-mesh-normals-array" count="36" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <source id="line.015-mesh-uvs" name="uvs">
+          <float_array id="line.015-mesh-uvs-array" count="72">0.375 0.5 0.125 0.75 0.125 0.5 0.625 0.0 0.375 0.25 0.375 0.0 0.625 0.75 0.375 1.0 0.375 0.75 0.625 0.5 0.375 0.75 0.375 0.5 0.875 0.5 0.625 0.75 0.625 0.5 0.625 0.25 0.375 0.5 0.375 0.25 0.375 0.5 0.375 0.75 0.125 0.75 0.625 0.0 0.625 0.25 0.375 0.25 0.625 0.75 0.625 1.0 0.375 1.0 0.625 0.5 0.625 0.75 0.375 0.75 0.875 0.5 0.875 0.75 0.625 0.75 0.625 0.25 0.625 0.5 0.375 0.5</float_array>
+          <technique_common>
+            <accessor source="#line.015-mesh-uvs-array" count="36" stride="2">
+              <param name="S" type="float"/>
+              <param name="T" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <vertices id="line.015-mesh-vertices">
+          <input semantic="POSITION" source="#line.015-mesh-positions"/>
+        </vertices>
+        <triangles count="12" material="lineblack1.5-material">
+          <input semantic="VERTEX" source="#line.015-mesh-vertices" offset="0"/>
+          <input semantic="NORMAL" source="#line.015-mesh-normals" offset="1"/>
+          <input semantic="TEXCOORD" source="#line.015-mesh-uvs" offset="2" set="0"/>
+          <p>4 0 0 0 1 1 1 2 2 2 3 3 1 4 4 0 5 5 5 6 6 0 7 7 3 8 8 6 9 9 3 10 10 4 11 11 7 12 12 5 13 13 6 14 14 7 15 15 4 16 16 1 17 17 4 18 18 3 19 19 0 20 20 2 21 21 7 22 22 1 23 23 5 24 24 2 25 25 0 26 26 6 27 27 5 28 28 3 29 29 7 30 30 2 31 31 5 32 32 7 33 33 6 34 34 4 35 35</p>
+        </triangles>
+      </mesh>
+    </geometry>
+    <geometry id="line.016-mesh" name="line.016">
+      <mesh>
+        <source id="line.016-mesh-positions" name="positions">
+          <float_array id="line.016-mesh-positions-array" count="24">179.97137451171875 -0.48000001907348633 -15.210000038146973 179.97137451171875 0.019999980926513672 -15.210000038146973 179.97137451171875 -0.48000001907348633 14.789999961853027 194.97137451171875 -0.48000001907348633 -15.210000038146973 194.97137451171875 0.019999980926513672 -15.210000038146973 194.97137451171875 -0.48000001907348633 14.789999961853027 194.97137451171875 0.019999980926513672 14.789999961853027 179.97137451171875 0.019999980926513672 14.789999961853027</float_array>
+          <technique_common>
+            <accessor source="#line.016-mesh-positions-array" count="8" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <source id="line.016-mesh-normals" name="normals">
+          <float_array id="line.016-mesh-normals-array" count="108">0.0 0.0 -1.0 0.0 0.0 -1.0 0.0 0.0 -1.0 -1.0 0.0 0.0 -1.0 0.0 0.0 -1.0 0.0 0.0 0.0 -1.0 0.0 0.0 -1.0 0.0 0.0 -1.0 0.0 1.0 0.0 0.0 1.0 0.0 0.0 1.0 0.0 0.0 0.0 0.0 1.0 0.0 0.0 1.0 0.0 0.0 1.0 0.0 1.0 0.0 0.0 1.0 0.0 0.0 1.0 0.0 0.0 0.0 -1.0 0.0 0.0 -1.0 0.0 0.0 -1.0 -1.0 0.0 0.0 -1.0 0.0 0.0 -1.0 0.0 0.0 0.0 -1.0 0.0 0.0 -1.0 0.0 0.0 -1.0 0.0 1.0 0.0 0.0 1.0 0.0 0.0 1.0 0.0 0.0 0.0 0.0 1.0 0.0 0.0 1.0 0.0 0.0 1.0 0.0 1.0 0.0 0.0 1.0 0.0 0.0 1.0 0.0</float_array>
+          <technique_common>
+            <accessor source="#line.016-mesh-normals-array" count="36" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <source id="line.016-mesh-uvs" name="uvs">
+          <float_array id="line.016-mesh-uvs-array" count="72">0.375 0.5 0.125 0.75 0.125 0.5 0.625 0.0 0.375 0.25 0.375 0.0 0.625 0.75 0.375 1.0 0.375 0.75 0.625 0.5 0.375 0.75 0.375 0.5 0.875 0.5 0.625 0.75 0.625 0.5 0.625 0.25 0.375 0.5 0.375 0.25 0.375 0.5 0.375 0.75 0.125 0.75 0.625 0.0 0.625 0.25 0.375 0.25 0.625 0.75 0.625 1.0 0.375 1.0 0.625 0.5 0.625 0.75 0.375 0.75 0.875 0.5 0.875 0.75 0.625 0.75 0.625 0.25 0.625 0.5 0.375 0.5</float_array>
+          <technique_common>
+            <accessor source="#line.016-mesh-uvs-array" count="36" stride="2">
+              <param name="S" type="float"/>
+              <param name="T" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <vertices id="line.016-mesh-vertices">
+          <input semantic="POSITION" source="#line.016-mesh-positions"/>
+        </vertices>
+        <triangles count="12" material="lineblack1.6-material">
+          <input semantic="VERTEX" source="#line.016-mesh-vertices" offset="0"/>
+          <input semantic="NORMAL" source="#line.016-mesh-normals" offset="1"/>
+          <input semantic="TEXCOORD" source="#line.016-mesh-uvs" offset="2" set="0"/>
+          <p>4 0 0 0 1 1 1 2 2 2 3 3 1 4 4 0 5 5 5 6 6 0 7 7 3 8 8 6 9 9 3 10 10 4 11 11 7 12 12 5 13 13 6 14 14 7 15 15 4 16 16 1 17 17 4 18 18 3 19 19 0 20 20 2 21 21 7 22 22 1 23 23 5 24 24 2 25 25 0 26 26 6 27 27 5 28 28 3 29 29 7 30 30 2 31 31 5 32 32 7 33 33 6 34 34 4 35 35</p>
+        </triangles>
+      </mesh>
+    </geometry>
+    <geometry id="line.017-mesh" name="line.017">
+      <mesh>
+        <source id="line.017-mesh-positions" name="positions">
+          <float_array id="line.017-mesh-positions-array" count="24">209.97137451171875 -0.48000001907348633 -15.210000038146973 209.97137451171875 0.019999980926513672 -15.210000038146973 209.97137451171875 -0.48000001907348633 14.789999961853027 224.97137451171875 -0.48000001907348633 -15.210000038146973 224.97137451171875 0.019999980926513672 -15.210000038146973 224.97137451171875 -0.48000001907348633 14.789999961853027 224.97137451171875 0.019999980926513672 14.789999961853027 209.97137451171875 0.019999980926513672 14.789999961853027</float_array>
+          <technique_common>
+            <accessor source="#line.017-mesh-positions-array" count="8" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <source id="line.017-mesh-normals" name="normals">
+          <float_array id="line.017-mesh-normals-array" count="108">0.0 0.0 -1.0 0.0 0.0 -1.0 0.0 0.0 -1.0 -1.0 0.0 0.0 -1.0 0.0 0.0 -1.0 0.0 0.0 0.0 -1.0 0.0 0.0 -1.0 0.0 0.0 -1.0 0.0 1.0 0.0 0.0 1.0 0.0 0.0 1.0 0.0 0.0 0.0 0.0 1.0 0.0 0.0 1.0 0.0 0.0 1.0 0.0 1.0 0.0 0.0 1.0 0.0 0.0 1.0 0.0 0.0 0.0 -1.0 0.0 0.0 -1.0 0.0 0.0 -1.0 -1.0 0.0 0.0 -1.0 0.0 0.0 -1.0 0.0 0.0 0.0 -1.0 0.0 0.0 -1.0 0.0 0.0 -1.0 0.0 1.0 0.0 0.0 1.0 0.0 0.0 1.0 0.0 0.0 0.0 0.0 1.0 0.0 0.0 1.0 0.0 0.0 1.0 0.0 1.0 0.0 0.0 1.0 0.0 0.0 1.0 0.0</float_array>
+          <technique_common>
+            <accessor source="#line.017-mesh-normals-array" count="36" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <source id="line.017-mesh-uvs" name="uvs">
+          <float_array id="line.017-mesh-uvs-array" count="72">0.375 0.5 0.125 0.75 0.125 0.5 0.625 0.0 0.375 0.25 0.375 0.0 0.625 0.75 0.375 1.0 0.375 0.75 0.625 0.5 0.375 0.75 0.375 0.5 0.875 0.5 0.625 0.75 0.625 0.5 0.625 0.25 0.375 0.5 0.375 0.25 0.375 0.5 0.375 0.75 0.125 0.75 0.625 0.0 0.625 0.25 0.375 0.25 0.625 0.75 0.625 1.0 0.375 1.0 0.625 0.5 0.625 0.75 0.375 0.75 0.875 0.5 0.875 0.75 0.625 0.75 0.625 0.25 0.625 0.5 0.375 0.5</float_array>
+          <technique_common>
+            <accessor source="#line.017-mesh-uvs-array" count="36" stride="2">
+              <param name="S" type="float"/>
+              <param name="T" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <vertices id="line.017-mesh-vertices">
+          <input semantic="POSITION" source="#line.017-mesh-positions"/>
+        </vertices>
+        <triangles count="12" material="lineblack1.7-material">
+          <input semantic="VERTEX" source="#line.017-mesh-vertices" offset="0"/>
+          <input semantic="NORMAL" source="#line.017-mesh-normals" offset="1"/>
+          <input semantic="TEXCOORD" source="#line.017-mesh-uvs" offset="2" set="0"/>
+          <p>4 0 0 0 1 1 1 2 2 2 3 3 1 4 4 0 5 5 5 6 6 0 7 7 3 8 8 6 9 9 3 10 10 4 11 11 7 12 12 5 13 13 6 14 14 7 15 15 4 16 16 1 17 17 4 18 18 3 19 19 0 20 20 2 21 21 7 22 22 1 23 23 5 24 24 2 25 25 0 26 26 6 27 27 5 28 28 3 29 29 7 30 30 2 31 31 5 32 32 7 33 33 6 34 34 4 35 35</p>
+        </triangles>
+      </mesh>
+    </geometry>
+    <geometry id="line.018-mesh" name="line.018">
+      <mesh>
+        <source id="line.018-mesh-positions" name="positions">
+          <float_array id="line.018-mesh-positions-array" count="24">239.97137451171875 -0.48000001907348633 -15.210000038146973 239.97137451171875 0.019999980926513672 -15.210000038146973 239.97137451171875 -0.48000001907348633 14.789999961853027 254.97137451171875 -0.48000001907348633 -15.210000038146973 254.97137451171875 0.019999980926513672 -15.210000038146973 254.97137451171875 -0.48000001907348633 14.789999961853027 254.97137451171875 0.019999980926513672 14.789999961853027 239.97137451171875 0.019999980926513672 14.789999961853027</float_array>
+          <technique_common>
+            <accessor source="#line.018-mesh-positions-array" count="8" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <source id="line.018-mesh-normals" name="normals">
+          <float_array id="line.018-mesh-normals-array" count="108">0.0 0.0 -1.0 0.0 0.0 -1.0 0.0 0.0 -1.0 -1.0 0.0 0.0 -1.0 0.0 0.0 -1.0 0.0 0.0 0.0 -1.0 0.0 0.0 -1.0 0.0 0.0 -1.0 0.0 1.0 0.0 0.0 1.0 0.0 0.0 1.0 0.0 0.0 0.0 0.0 1.0 0.0 0.0 1.0 0.0 0.0 1.0 0.0 1.0 0.0 0.0 1.0 0.0 0.0 1.0 0.0 0.0 0.0 -1.0 0.0 0.0 -1.0 0.0 0.0 -1.0 -1.0 0.0 0.0 -1.0 0.0 0.0 -1.0 0.0 0.0 0.0 -1.0 0.0 0.0 -1.0 0.0 0.0 -1.0 0.0 1.0 0.0 0.0 1.0 0.0 0.0 1.0 0.0 0.0 0.0 0.0 1.0 0.0 0.0 1.0 0.0 0.0 1.0 0.0 1.0 0.0 0.0 1.0 0.0 0.0 1.0 0.0</float_array>
+          <technique_common>
+            <accessor source="#line.018-mesh-normals-array" count="36" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <source id="line.018-mesh-uvs" name="uvs">
+          <float_array id="line.018-mesh-uvs-array" count="72">0.375 0.5 0.125 0.75 0.125 0.5 0.625 0.0 0.375 0.25 0.375 0.0 0.625 0.75 0.375 1.0 0.375 0.75 0.625 0.5 0.375 0.75 0.375 0.5 0.875 0.5 0.625 0.75 0.625 0.5 0.625 0.25 0.375 0.5 0.375 0.25 0.375 0.5 0.375 0.75 0.125 0.75 0.625 0.0 0.625 0.25 0.375 0.25 0.625 0.75 0.625 1.0 0.375 1.0 0.625 0.5 0.625 0.75 0.375 0.75 0.875 0.5 0.875 0.75 0.625 0.75 0.625 0.25 0.625 0.5 0.375 0.5</float_array>
+          <technique_common>
+            <accessor source="#line.018-mesh-uvs-array" count="36" stride="2">
+              <param name="S" type="float"/>
+              <param name="T" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <vertices id="line.018-mesh-vertices">
+          <input semantic="POSITION" source="#line.018-mesh-positions"/>
+        </vertices>
+        <triangles count="12" material="lineblack1.8-material">
+          <input semantic="VERTEX" source="#line.018-mesh-vertices" offset="0"/>
+          <input semantic="NORMAL" source="#line.018-mesh-normals" offset="1"/>
+          <input semantic="TEXCOORD" source="#line.018-mesh-uvs" offset="2" set="0"/>
+          <p>4 0 0 0 1 1 1 2 2 2 3 3 1 4 4 0 5 5 5 6 6 0 7 7 3 8 8 6 9 9 3 10 10 4 11 11 7 12 12 5 13 13 6 14 14 7 15 15 4 16 16 1 17 17 4 18 18 3 19 19 0 20 20 2 21 21 7 22 22 1 23 23 5 24 24 2 25 25 0 26 26 6 27 27 5 28 28 3 29 29 7 30 30 2 31 31 5 32 32 7 33 33 6 34 34 4 35 35</p>
+        </triangles>
+      </mesh>
+    </geometry>
+    <geometry id="line.019-mesh" name="line.019">
+      <mesh>
+        <source id="line.019-mesh-positions" name="positions">
+          <float_array id="line.019-mesh-positions-array" count="24">269.97137451171875 -0.48000001907348633 -15.210000038146973 269.97137451171875 0.019999980926513672 -15.210000038146973 269.97137451171875 -0.48000001907348633 14.789999961853027 284.97137451171875 -0.48000001907348633 -15.210000038146973 284.97137451171875 0.019999980926513672 -15.210000038146973 284.97137451171875 -0.48000001907348633 14.789999961853027 284.97137451171875 0.019999980926513672 14.789999961853027 269.97137451171875 0.019999980926513672 14.789999961853027</float_array>
+          <technique_common>
+            <accessor source="#line.019-mesh-positions-array" count="8" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <source id="line.019-mesh-normals" name="normals">
+          <float_array id="line.019-mesh-normals-array" count="108">0.0 0.0 -1.0 0.0 0.0 -1.0 0.0 0.0 -1.0 -1.0 0.0 0.0 -1.0 0.0 0.0 -1.0 0.0 0.0 0.0 -1.0 0.0 0.0 -1.0 0.0 0.0 -1.0 0.0 1.0 0.0 0.0 1.0 0.0 0.0 1.0 0.0 0.0 0.0 0.0 1.0 0.0 0.0 1.0 0.0 0.0 1.0 0.0 1.0 0.0 0.0 1.0 0.0 0.0 1.0 0.0 0.0 0.0 -1.0 0.0 0.0 -1.0 0.0 0.0 -1.0 -1.0 0.0 0.0 -1.0 0.0 0.0 -1.0 0.0 0.0 0.0 -1.0 0.0 0.0 -1.0 0.0 0.0 -1.0 0.0 1.0 0.0 0.0 1.0 0.0 0.0 1.0 0.0 0.0 0.0 0.0 1.0 0.0 0.0 1.0 0.0 0.0 1.0 0.0 1.0 0.0 0.0 1.0 0.0 0.0 1.0 0.0</float_array>
+          <technique_common>
+            <accessor source="#line.019-mesh-normals-array" count="36" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <source id="line.019-mesh-uvs" name="uvs">
+          <float_array id="line.019-mesh-uvs-array" count="72">0.375 0.5 0.125 0.75 0.125 0.5 0.625 0.0 0.375 0.25 0.375 0.0 0.625 0.75 0.375 1.0 0.375 0.75 0.625 0.5 0.375 0.75 0.375 0.5 0.875 0.5 0.625 0.75 0.625 0.5 0.625 0.25 0.375 0.5 0.375 0.25 0.375 0.5 0.375 0.75 0.125 0.75 0.625 0.0 0.625 0.25 0.375 0.25 0.625 0.75 0.625 1.0 0.375 1.0 0.625 0.5 0.625 0.75 0.375 0.75 0.875 0.5 0.875 0.75 0.625 0.75 0.625 0.25 0.625 0.5 0.375 0.5</float_array>
+          <technique_common>
+            <accessor source="#line.019-mesh-uvs-array" count="36" stride="2">
+              <param name="S" type="float"/>
+              <param name="T" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <vertices id="line.019-mesh-vertices">
+          <input semantic="POSITION" source="#line.019-mesh-positions"/>
+        </vertices>
+        <triangles count="12" material="lineblack1.9-material">
+          <input semantic="VERTEX" source="#line.019-mesh-vertices" offset="0"/>
+          <input semantic="NORMAL" source="#line.019-mesh-normals" offset="1"/>
+          <input semantic="TEXCOORD" source="#line.019-mesh-uvs" offset="2" set="0"/>
+          <p>4 0 0 0 1 1 1 2 2 2 3 3 1 4 4 0 5 5 5 6 6 0 7 7 3 8 8 6 9 9 3 10 10 4 11 11 7 12 12 5 13 13 6 14 14 7 15 15 4 16 16 1 17 17 4 18 18 3 19 19 0 20 20 2 21 21 7 22 22 1 23 23 5 24 24 2 25 25 0 26 26 6 27 27 5 28 28 3 29 29 7 30 30 2 31 31 5 32 32 7 33 33 6 34 34 4 35 35</p>
+        </triangles>
+      </mesh>
+    </geometry>
+  </library_geometries>
+  <library_visual_scenes>
+    <visual_scene id="Scene" name="Scene">
+      <node id="wall" name="wall" type="NODE">
+        <matrix sid="transform">1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 1</matrix>
+        <instance_geometry url="#wall-mesh">
+          <bind_material>
+            <technique_common>
+              <instance_material symbol="wallwhite-material" target="#wallwhite-material"/>
+            </technique_common>
+          </bind_material>
+        </instance_geometry>
+      </node>
+      <node id="Plane" name="Plane" type="NODE">
+        <matrix sid="transform">1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 1</matrix>
+        <instance_geometry url="#Plane-mesh"/>
+      </node>
+      <node id="line" name="line" type="NODE">
+        <matrix sid="transform">1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 1</matrix>
+        <instance_geometry url="#line-mesh">
+          <bind_material>
+            <technique_common>
+              <instance_material symbol="lineblack0-material" target="#lineblack0-material"/>
+            </technique_common>
+          </bind_material>
+        </instance_geometry>
+      </node>
+      <node id="line.001" name="line.001" type="NODE">
+        <matrix sid="transform">1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 1</matrix>
+        <instance_geometry url="#line.001-mesh">
+          <bind_material>
+            <technique_common>
+              <instance_material symbol="lineblack0.1-material" target="#lineblack0.1-material"/>
+            </technique_common>
+          </bind_material>
+        </instance_geometry>
+      </node>
+      <node id="line.002" name="line.002" type="NODE">
+        <matrix sid="transform">1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 1</matrix>
+        <instance_geometry url="#line.002-mesh">
+          <bind_material>
+            <technique_common>
+              <instance_material symbol="lineblack0.2-material" target="#lineblack0.2-material"/>
+            </technique_common>
+          </bind_material>
+        </instance_geometry>
+      </node>
+      <node id="line.003" name="line.003" type="NODE">
+        <matrix sid="transform">1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 1</matrix>
+        <instance_geometry url="#line.003-mesh">
+          <bind_material>
+            <technique_common>
+              <instance_material symbol="lineblack0.3-material" target="#lineblack0.3-material"/>
+            </technique_common>
+          </bind_material>
+        </instance_geometry>
+      </node>
+      <node id="line.004" name="line.004" type="NODE">
+        <matrix sid="transform">1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 1</matrix>
+        <instance_geometry url="#line.004-mesh">
+          <bind_material>
+            <technique_common>
+              <instance_material symbol="lineblack0.4-material" target="#lineblack0.4-material"/>
+            </technique_common>
+          </bind_material>
+        </instance_geometry>
+      </node>
+      <node id="line.005" name="line.005" type="NODE">
+        <matrix sid="transform">1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 1</matrix>
+        <instance_geometry url="#line.005-mesh">
+          <bind_material>
+            <technique_common>
+              <instance_material symbol="lineblack0.5-material" target="#lineblack0.5-material"/>
+            </technique_common>
+          </bind_material>
+        </instance_geometry>
+      </node>
+      <node id="line.006" name="line.006" type="NODE">
+        <matrix sid="transform">1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 1</matrix>
+        <instance_geometry url="#line.006-mesh">
+          <bind_material>
+            <technique_common>
+              <instance_material symbol="lineblack0.6-material" target="#lineblack0.6-material"/>
+            </technique_common>
+          </bind_material>
+        </instance_geometry>
+      </node>
+      <node id="line.007" name="line.007" type="NODE">
+        <matrix sid="transform">1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 1</matrix>
+        <instance_geometry url="#line.007-mesh">
+          <bind_material>
+            <technique_common>
+              <instance_material symbol="lineblack0.7-material" target="#lineblack0.7-material"/>
+            </technique_common>
+          </bind_material>
+        </instance_geometry>
+      </node>
+      <node id="line.008" name="line.008" type="NODE">
+        <matrix sid="transform">1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 1</matrix>
+        <instance_geometry url="#line.008-mesh">
+          <bind_material>
+            <technique_common>
+              <instance_material symbol="lineblack0.8-material" target="#lineblack0.8-material"/>
+            </technique_common>
+          </bind_material>
+        </instance_geometry>
+      </node>
+      <node id="line.009" name="line.009" type="NODE">
+        <matrix sid="transform">1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 1</matrix>
+        <instance_geometry url="#line.009-mesh">
+          <bind_material>
+            <technique_common>
+              <instance_material symbol="lineblack0.9-material" target="#lineblack0.9-material"/>
+            </technique_common>
+          </bind_material>
+        </instance_geometry>
+      </node>
+      <node id="line.010" name="line.010" type="NODE">
+        <matrix sid="transform">1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 1</matrix>
+        <instance_geometry url="#line.010-mesh">
+          <bind_material>
+            <technique_common>
+              <instance_material symbol="lineblack1.0-material" target="#lineblack1.0-material"/>
+            </technique_common>
+          </bind_material>
+        </instance_geometry>
+      </node>
+      <node id="line.011" name="line.011" type="NODE">
+        <matrix sid="transform">1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 1</matrix>
+        <instance_geometry url="#line.011-mesh">
+          <bind_material>
+            <technique_common>
+              <instance_material symbol="lineblack1.1-material" target="#lineblack1.1-material"/>
+            </technique_common>
+          </bind_material>
+        </instance_geometry>
+      </node>
+      <node id="line.012" name="line.012" type="NODE">
+        <matrix sid="transform">1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 1</matrix>
+        <instance_geometry url="#line.012-mesh">
+          <bind_material>
+            <technique_common>
+              <instance_material symbol="lineblack1.2-material" target="#lineblack1.2-material"/>
+            </technique_common>
+          </bind_material>
+        </instance_geometry>
+      </node>
+      <node id="line.013" name="line.013" type="NODE">
+        <matrix sid="transform">1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 1</matrix>
+        <instance_geometry url="#line.013-mesh">
+          <bind_material>
+            <technique_common>
+              <instance_material symbol="lineblack1.3-material" target="#lineblack1.3-material"/>
+            </technique_common>
+          </bind_material>
+        </instance_geometry>
+      </node>
+      <node id="line.014" name="line.014" type="NODE">
+        <matrix sid="transform">1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 1</matrix>
+        <instance_geometry url="#line.014-mesh">
+          <bind_material>
+            <technique_common>
+              <instance_material symbol="lineblack1.4-material" target="#lineblack1.4-material"/>
+            </technique_common>
+          </bind_material>
+        </instance_geometry>
+      </node>
+      <node id="line.015" name="line.015" type="NODE">
+        <matrix sid="transform">1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 1</matrix>
+        <instance_geometry url="#line.015-mesh">
+          <bind_material>
+            <technique_common>
+              <instance_material symbol="lineblack1.5-material" target="#lineblack1.5-material"/>
+            </technique_common>
+          </bind_material>
+        </instance_geometry>
+      </node>
+      <node id="line.016" name="line.016" type="NODE">
+        <matrix sid="transform">1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 1</matrix>
+        <instance_geometry url="#line.016-mesh">
+          <bind_material>
+            <technique_common>
+              <instance_material symbol="lineblack1.6-material" target="#lineblack1.6-material"/>
+            </technique_common>
+          </bind_material>
+        </instance_geometry>
+      </node>
+      <node id="line.017" name="line.017" type="NODE">
+        <matrix sid="transform">1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 1</matrix>
+        <instance_geometry url="#line.017-mesh">
+          <bind_material>
+            <technique_common>
+              <instance_material symbol="lineblack1.7-material" target="#lineblack1.7-material"/>
+            </technique_common>
+          </bind_material>
+        </instance_geometry>
+      </node>
+      <node id="line.018" name="line.018" type="NODE">
+        <matrix sid="transform">1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 1</matrix>
+        <instance_geometry url="#line.018-mesh">
+          <bind_material>
+            <technique_common>
+              <instance_material symbol="lineblack1.8-material" target="#lineblack1.8-material"/>
+            </technique_common>
+          </bind_material>
+        </instance_geometry>
+      </node>
+      <node id="line.019" name="line.019" type="NODE">
+        <matrix sid="transform">1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 1</matrix>
+        <instance_geometry url="#line.019-mesh">
+          <bind_material>
+            <technique_common>
+              <instance_material symbol="lineblack1.9-material" target="#lineblack1.9-material"/>
+            </technique_common>
+          </bind_material>
+        </instance_geometry>
+      </node>
+    </visual_scene>
+  </library_visual_scenes>
+  <scene>
+    <instance_visual_scene url="#Scene"/>
+  </scene>
+</COLLADA>

@@ -1,0 +1,67 @@
+{
+  "lineblack": {
+    "name": "lineblack",
+    "mapTo": "lineblack",
+    "class": "Material",
+    "Stages": [
+      {
+        "diffuseColor": [
+          0,
+          0,
+          0,
+          1
+        ]
+      },
+      {
+        "diffuseColor": null
+      },
+      {
+        "diffuseColor": null
+      },
+      {
+        "diffuseColor": null
+      }
+    ]
+  },
+  "wall_color_darkgray": {
+    "name": "wall_color_darkgray",
+    "mapTo": "wall_color",
+    "class": "Material",
+    "Stages": [
+      {},
+      {},
+      {},
+      {}
+    ]
+  },
+  "wall_color_lightgray": {
+    "name": "wall_color_lightgray",
+    "mapTo": "wall_color",
+    "class": "Material",
+    "Stages": [
+      {},
+      {},
+      {},
+      {}
+    ]
+  },
+  "wallwhite": {
+    "name": "wallwhite",
+    "mapTo": "wallwhite",
+    "class": "Material",
+    "Stages": [
+      {
+        "emissive": true
+      },
+      {
+        "emissive": null
+      },
+      {
+        "emissive": null
+      },
+      {
+        "emissive": null
+      }
+    ]
+  }
+}
