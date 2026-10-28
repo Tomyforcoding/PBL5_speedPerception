@@ -354,9 +354,6 @@ See the [BeamNG Modding Guidelines](https://beamng.com/game/support/policies/mod
 
 <div align="center">
 
-**PBL5 · Speed Perception**
 
-
-Maintained by [Tomyforcoding](https://github.com/Tomyforcoding)
 
 </div>
